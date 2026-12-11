@@ -1,0 +1,185 @@
+{
+  "format": "mujoco-football-brain",
+  "version": 1,
+  "input_count": 18,
+  "output_count": 2,
+  "input_names": [
+    "ball_local_x",
+    "ball_local_y",
+    "ball_local_z",
+    "goal_local_x",
+    "goal_local_y",
+    "goal_local_z",
+    "ball_velocity_local_x",
+    "ball_velocity_local_y",
+    "ball_velocity_local_z",
+    "robot_velocity_local_x",
+    "robot_velocity_local_y",
+    "robot_velocity_local_z",
+    "robot_yaw_rate",
+    "left_wheel_speed",
+    "right_wheel_speed",
+    "opponent_local_x",
+    "opponent_local_y",
+    "opponent_present"
+  ],
+  "output_names": [
+    "left_drive",
+    "right_drive"
+  ],
+  "neurons": [
+    {
+      "function": "absolute",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 17,
+          "weight": -0.34951257118788615,
+          "value": 0.20749344175790818
+        }
+      ]
+    },
+    {
+      "function": "product",
+      "inputs": [
+        {
+          "source": "neuron",
+          "index": 3,
+          "weight": -0.5413667002431644,
+          "value": 0.11758887968544074
+        },
+        {
+          "source": "neuron",
+          "index": 5,
+          "weight": -1.6957041367947667,
+          "value": 0.35914040544361725
+        },
+        {
+          "source": "neuron",
+          "index": 7,
+          "weight": -0.34698232553091524,
+          "value": 0.9787274199691447
+        }
+      ]
+    },
+    {
+      "function": "oscillate_saw",
+      "inputs": [
+        {
+          "source": "constant",
+          "index": 1,
+          "weight": 0.7557732380971406,
+          "value": 0.2175717909247672
+        },
+        {
+          "source": "constant",
+          "index": 5,
+          "weight": -0.7409942155864249,
+          "value": -0.37004840464058675
+        }
+      ]
+    },
+    {
+      "function": "absolute",
+      "inputs": [
+        {
+          "source": "neuron",
+          "index": 5,
+          "weight": -0.8284439763548059,
+          "value": 0.2057855419883116
+        }
+      ]
+    },
+    {
+      "function": "greater_than",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 6,
+          "weight": -1.1173057906115869,
+          "value": -0.3259235154986231
+        },
+        {
+          "source": "neuron",
+          "index": 6,
+          "weight": -1.922275722870563,
+          "value": 0.8202668746418729
+        }
+      ]
+    },
+    {
+      "function": "differentiate",
+      "inputs": [
+        {
+          "source": "neuron",
+          "index": 7,
+          "weight": 0.9275688105932334,
+          "value": -0.17865714031990088
+        }
+      ]
+    },
+    {
+      "function": "absolute",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 5,
+          "weight": 0.08929719120824053,
+          "value": 0.5322073856731819
+        }
+      ]
+    },
+    {
+      "function": "greater_than",
+      "inputs": [
+        {
+          "source": "neuron",
+          "index": 2,
+          "weight": -0.9260104594923955,
+          "value": 0.5610971888047251
+        },
+        {
+          "source": "neuron",
+          "index": 2,
+          "weight": 1.0561524641982247,
+          "value": -0.2061181742740794
+        }
+      ]
+    },
+    {
+      "function": "if",
+      "inputs": [
+        {
+          "source": "neuron",
+          "index": 5,
+          "weight": 1.7572884810367029,
+          "value": -0.23210381207516342
+        },
+        {
+          "source": "input",
+          "index": 3,
+          "weight": 0.8177146288701622,
+          "value": 0.8389274233503328
+        },
+        {
+          "source": "input",
+          "index": 1,
+          "weight": 1.4907297338721706,
+          "value": 0.14557078593408934
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "neuron": 1,
+      "weight": 0.009282316649777744,
+      "bias": 0.368758153892636
+    },
+    {
+      "neuron": 8,
+      "weight": 2.0672180502255437,
+      "bias": 0.3881409843501251
+    }
+  ]
+}

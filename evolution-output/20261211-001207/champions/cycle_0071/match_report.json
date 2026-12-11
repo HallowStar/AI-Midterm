@@ -1,0 +1,6219 @@
+{
+  "scores": {
+    "blue": 1.59455932224144,
+    "red": 2.943206808515496
+  },
+  "trials": [
+    {
+      "context": {
+        "cycle": 71,
+        "total_cycles": 100,
+        "active_role": "red",
+        "active_individual_index": 0,
+        "population_size": 256,
+        "opponent_champion_cycle": 71,
+        "scheduled_physics_steps_before": 658944000,
+        "total_planned_physics_steps": 921600000
+      },
+      "trial_index": 0,
+      "planned_seconds": 12.0,
+      "elapsed_seconds": 4.774,
+      "simulation_steps": 2387,
+      "termination_reason": "goal",
+      "scoring_player": "red",
+      "goal_side": "left",
+      "first_goal_step": 2387,
+      "ball_initial_position": [
+        0.0,
+        0.0,
+        0.55
+      ],
+      "ball_final_position": [
+        -1.6280037415320514,
+        0.22751198955595098,
+        0.047972821510533885
+      ],
+      "ball_path_length": 3.123348435778973,
+      "maximum_ball_speed": 3.160859684168698,
+      "blue": {
+        "role": "blue",
+        "initial_position": [
+          -0.9212802380071229,
+          -1.1394742419159038e-09,
+          0.07514309926737531
+        ],
+        "final_position": [
+          -0.5961011664889896,
+          0.7369186909189319,
+          0.07556935450164076
+        ],
+        "path_length": 1.0998899897795995,
+        "maximum_speed": 0.6062508108119443,
+        "maximum_tilt_degrees": 4.677402310664143,
+        "initial_target_goal_distance": 2.201280238007123,
+        "final_target_goal_distance": 2.015640033321183,
+        "minimum_target_goal_distance": 1.7849829413822689,
+        "initial_ball_target_distance": 1.28,
+        "final_ball_target_distance": 2.916890033264216,
+        "minimum_ball_target_distance": 1.1342049490177244,
+        "minimum_ball_distance": 0.2465165055153056,
+        "ball_contact_events": 0,
+        "ball_contact_seconds": 0.0,
+        "ball_proximity_seconds": 0.7300000000000005,
+        "opponent_contact_events": 2,
+        "mean_control_effort": 0.47865052822789417,
+        "maximum_control_effort": 0.5463001482521124,
+        "invalid_state": false,
+        "out_of_bounds": false
+      },
+      "red": {
+        "role": "red",
+        "initial_position": [
+          0.9212802380071229,
+          1.139474241938919e-09,
+          0.07514309926737531
+        ],
+        "final_position": [
+          -0.7631903609315331,
+          -0.6983957202220379,
+          0.07598679030220144
+        ],
+        "path_length": 2.694310053984906,
+        "maximum_speed": 0.7036213988484129,
+        "maximum_tilt_degrees": 8.27741257062527,
+        "initial_target_goal_distance": 2.201280238007123,
+        "final_target_goal_distance": 0.8688203410708902,
+        "minimum_target_goal_distance": 0.638245016939702,
+        "initial_ball_target_distance": 1.28,
+        "final_ball_target_distance": 0.4157743492713493,
+        "minimum_ball_target_distance": 0.41312888383426144,
+        "minimum_ball_distance": 0.1631664879898561,
+        "ball_contact_events": 4,
+        "ball_contact_seconds": 0.020000000000000004,
+        "ball_proximity_seconds": 0.9120000000000007,
+        "opponent_contact_events": 2,
+        "mean_control_effort": 0.9442393864178106,
+        "maximum_control_effort": 0.9696874744865658,
+        "invalid_state": false,
+        "out_of_bounds": false
+      },
+      "trace": [
+        {
+          "step": 50,
+          "time": 0.1,
+          "blue_position": [
+            -0.9075912098966493,
+            0.004352154460551271,
+            0.07556949689216756
+          ],
+          "red_position": [
+            0.9017069779017252,
+            0.01772000435741335,
+            0.08334311030319755
+          ],
+          "ball_position": [
+            0.013637728203422265,
+            0.03353428555210667,
+            0.5019310000000001
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.927778935725904
+          ],
+          "red_controls": [
+            18.35169039298259,
+            4.1544244683459155
+          ],
+          "blue_ball_goal_distance": 1.2668062013336054,
+          "red_ball_goal_distance": 1.294072300970391,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 100,
+          "time": 0.2,
+          "blue_position": [
+            -0.8788117166095211,
+            0.005905918959580445,
+            0.0755589860607881
+          ],
+          "red_position": [
+            0.8683246685824333,
+            0.027385537960048202,
+            0.07558208702685022
+          ],
+          "ball_position": [
+            0.02755377739058782,
+            0.06775294427874602,
+            0.35576200000000013
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.936933071626491
+          ],
+          "red_controls": [
+            18.35169039298259,
+            12.188354399106665
+          ],
+          "blue_ball_goal_distance": 1.2542774820537217,
+          "red_ball_goal_distance": 1.3093079630960907,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 150,
+          "time": 0.3,
+          "blue_position": [
+            -0.8467681505178433,
+            0.00963003163336816,
+            0.07522314473635298
+          ],
+          "red_position": [
+            0.8188241112190934,
+            0.040529672096344435,
+            0.07557437821667173
+          ],
+          "ball_position": [
+            0.0414698265777535,
+            0.10197160300538567,
+            0.11149299999999983
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.769492521340599
+          ],
+          "red_controls": [
+            18.35169039298259,
+            18.83505501870927
+          ],
+          "blue_ball_goal_distance": 1.2427208851133178,
+          "red_ball_goal_distance": 1.3253983214018819,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 200,
+          "time": 0.4,
+          "blue_position": [
+            -0.814807561032535,
+            0.015209494183251683,
+            0.075191046034154
+          ],
+          "red_position": [
+            0.7613825411131219,
+            0.06030967068044662,
+            0.07556156114790819
+          ],
+          "ball_position": [
+            0.059173024806861305,
+            0.13238132924442675,
+            0.11761875265118961
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.657628850881032
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.81091448161743
+          ],
+          "blue_ball_goal_distance": 1.2279834362448663,
+          "red_ball_goal_distance": 1.3457002662936794,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 250,
+          "time": 0.5,
+          "blue_position": [
+            -0.7846588394955059,
+            0.022746945464676087,
+            0.07518234847409165
+          ],
+          "red_position": [
+            0.7025781946818354,
+            0.08549658037174794,
+            0.0755383605640364
+          ],
+          "ball_position": [
+            0.07802825201243814,
+            0.16163122416462644,
+            0.13211898843773548
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.947787489673509
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.89533840435176
+          ],
+          "blue_ball_goal_distance": 1.2127904747256346,
+          "red_ball_goal_distance": 1.3676130249046747,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 300,
+          "time": 0.6,
+          "blue_position": [
+            -0.7552136107903075,
+            0.03227085012900539,
+            0.07517401146433793
+          ],
+          "red_position": [
+            0.6429166901141022,
+            0.11447781772210433,
+            0.07548226091370805
+          ],
+          "ball_position": [
+            0.09688347921801498,
+            0.19088111908482613,
+            0.04851922422428139
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.781551009112015
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.909614426469318
+          ],
+          "blue_ball_goal_distance": 1.198415747297383,
+          "red_ball_goal_distance": 1.3900516957892541,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 350,
+          "time": 0.7000000000000001,
+          "blue_position": [
+            -0.7266717576355812,
+            0.04351287859252364,
+            0.07516768716754434
+          ],
+          "red_position": [
+            0.5816413237857768,
+            0.1452337655132621,
+            0.07557078743710824
+          ],
+          "ball_position": [
+            0.1168184788451223,
+            0.219324155197069,
+            0.06823077054979258
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.613506801802608
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.908749625263468
+          ],
+          "blue_ball_goal_distance": 1.183678307737826,
+          "red_ball_goal_distance": 1.4139324410650282,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 400,
+          "time": 0.8,
+          "blue_position": [
+            -0.6992864157950538,
+            0.056173818834306735,
+            0.07516018460895062
+          ],
+          "red_position": [
+            0.5189690977259067,
+            0.17549109655414136,
+            0.07552691719301914
+          ],
+          "ball_position": [
+            0.1369426452928937,
+            0.24769726759440147,
+            0.04848822741631403
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.336395879462927
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.910632360407035
+          ],
+          "blue_ball_goal_distance": 1.1695871290860462,
+          "red_ball_goal_distance": 1.438429837156945,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 450,
+          "time": 0.9,
+          "blue_position": [
+            -0.6728276274527369,
+            0.07013807397535265,
+            0.07515342096503717
+          ],
+          "red_position": [
+            0.45540388899658346,
+            0.20397230234879243,
+            0.07543664142483965
+          ],
+          "ball_position": [
+            0.1573063505706329,
+            0.27606716435424744,
+            0.04796915563703202
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.160963752404747
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91106955444365
+          ],
+          "blue_ball_goal_distance": 1.1561375825149987,
+          "red_ball_goal_distance": 1.4635787046227704,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 500,
+          "time": 1.0,
+          "blue_position": [
+            -0.6472727145428255,
+            0.08523540718779463,
+            0.0751479051942047
+          ],
+          "red_position": [
+            0.39088206002543757,
+            0.2306486569638868,
+            0.07537249607877032
+          ],
+          "ball_position": [
+            0.17769529653319308,
+            0.3044564521658439,
+            0.04795983197760872
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.011221145074785
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.9120290829794
+          ],
+          "blue_ball_goal_distance": 1.1435774527990914,
+          "red_ball_goal_distance": 1.4891505326193208,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 550,
+          "time": 1.1,
+          "blue_position": [
+            -0.6226157189620547,
+            0.10132062036731218,
+            0.0751454570288049
+          ],
+          "red_position": [
+            0.3263212163530099,
+            0.2549529070821191,
+            0.07540770772560064
+          ],
+          "ball_position": [
+            0.18285482696527108,
+            0.3378358512187075,
+            0.05485864975225428
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.86959641687914
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912213878223085
+          ],
+          "blue_ball_goal_distance": 1.1479810943922701,
+          "red_ball_goal_distance": 1.5013584872189125,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 600,
+          "time": 1.2,
+          "blue_position": [
+            -0.5950608271303744,
+            0.12148135097807745,
+            0.07522567317257312
+          ],
+          "red_position": [
+            0.2615753936651236,
+            0.27632310536396454,
+            0.07544097615929875
+          ],
+          "ball_position": [
+            0.125368856200364,
+            0.39091510209013924,
+            0.04988503664641414
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            14.391211008533382
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.911015991108947
+          ],
+          "blue_ball_goal_distance": 1.2190109496121024,
+          "red_ball_goal_distance": 1.4587241819549246,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 650,
+          "time": 1.3,
+          "blue_position": [
+            -0.5687363522984171,
+            0.14364391032672738,
+            0.07541922200451741
+          ],
+          "red_position": [
+            0.1959796116356568,
+            0.2948317194419047,
+            0.07555372893129678
+          ],
+          "ball_position": [
+            0.061613093216706605,
+            0.44315142151672376,
+            0.04901971717843662
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.01631976013401
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91285445954628
+          ],
+          "blue_ball_goal_distance": 1.2964759299783606,
+          "red_ball_goal_distance": 1.4129079496849015,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 700,
+          "time": 1.4000000000000001,
+          "blue_position": [
+            -0.5427462978824369,
+            0.16971694314877805,
+            0.07550775980554743
+          ],
+          "red_position": [
+            0.12846006269823823,
+            0.31023112257436203,
+            0.07537459971974325
+          ],
+          "ball_position": [
+            -0.0006157794784342886,
+            0.49299529665244396,
+            0.048005657642887764
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            14.599537177888841
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912474524769763
+          ],
+          "blue_ball_goal_distance": 1.3722321732019656,
+          "red_ball_goal_distance": 1.3710829100535844,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 750,
+          "time": 1.5,
+          "blue_position": [
+            -0.519020076222326,
+            0.19986319200593444,
+            0.07541657976985167
+          ],
+          "red_position": [
+            0.05977576271187076,
+            0.3215055106181083,
+            0.07531084557583628
+          ],
+          "ball_position": [
+            -0.06205940216020405,
+            0.5422524442175797,
+            0.047962833149763094
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            14.219908243118766
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91291654000056
+          ],
+          "blue_ball_goal_distance": 1.4474671506416108,
+          "red_ball_goal_distance": 1.3331980397248937,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 800,
+          "time": 1.6,
+          "blue_position": [
+            -0.49973320643310615,
+            0.23320214993959346,
+            0.07542021522383725
+          ],
+          "red_position": [
+            -0.009456869006991048,
+            0.32938589067626745,
+            0.07530353468078796
+          ],
+          "ball_position": [
+            -0.12350294281347425,
+            0.5915095260240828,
+            0.04798601403505273
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            14.14690116062257
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912724232829987
+          ],
+          "blue_ball_goal_distance": 1.5230574611167227,
+          "red_ball_goal_distance": 1.2989876684011783,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 850,
+          "time": 1.7,
+          "blue_position": [
+            -0.48638484427555845,
+            0.2687260918603589,
+            0.07536968749743349
+          ],
+          "red_position": [
+            -0.07909141323846296,
+            0.3338804749739341,
+            0.0753019843693104
+          ],
+          "ball_position": [
+            -0.1849465457804239,
+            0.640766657785227,
+            0.04800565076672461
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.942363643591513
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912337753618388
+          ],
+          "blue_ball_goal_distance": 1.5989528735154284,
+          "red_ball_goal_distance": 1.2687489812123893,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 900,
+          "time": 1.8,
+          "blue_position": [
+            -0.47892412075421276,
+            0.30526874819130645,
+            0.07531776997952813
+          ],
+          "red_position": [
+            -0.1488003890176645,
+            0.33510000784562843,
+            0.0753206899100429
+          ],
+          "ball_position": [
+            -0.24639015574871728,
+            0.6900237951590973,
+            0.04796283314962854
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.613642645943656
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912317590474885
+          ],
+          "blue_ball_goal_distance": 1.6751118605789757,
+          "red_ball_goal_distance": 1.2427719613907149,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 950,
+          "time": 1.9000000000000001,
+          "blue_position": [
+            -0.4770552752768457,
+            0.34177762661776195,
+            0.07530339132424382
+          ],
+          "red_position": [
+            -0.21848318448670073,
+            0.33311955400274706,
+            0.0753562900030937
+          ],
+          "ball_position": [
+            -0.3078336837231103,
+            0.7392808668013997,
+            0.04798601403505274
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.177736937443832
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912987979825438
+          ],
+          "blue_ball_goal_distance": 1.7514999306835075,
+          "red_ball_goal_distance": 1.2213285989126785,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1000,
+          "time": 2.0,
+          "blue_position": [
+            -0.5037549852737343,
+            0.37440590532320117,
+            0.08059322782138179
+          ],
+          "red_position": [
+            -0.2729058907438425,
+            0.3347528119694816,
+            0.07565125207573813
+          ],
+          "ball_position": [
+            -0.3692772740111705,
+            0.7885379883983333,
+            0.048005650766724604
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.651591248750627
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914222195162637
+          ],
+          "blue_ball_goal_distance": 1.8280885333366674,
+          "red_ball_goal_distance": 1.2046609659069287,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1050,
+          "time": 2.1,
+          "blue_position": [
+            -0.5309107390464602,
+            0.39671688952781475,
+            0.07753762826789902
+          ],
+          "red_position": [
+            -0.29481911147374307,
+            0.3453879492028256,
+            0.08008034294018822
+          ],
+          "ball_position": [
+            -0.43072087130057307,
+            0.8377951156079916,
+            0.04796283314962855
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.857798978239437
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914540625818177
+          ],
+          "blue_ball_goal_distance": 1.9048534209329597,
+          "red_ball_goal_distance": 1.1929692762938473,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1100,
+          "time": 2.2,
+          "blue_position": [
+            -0.5412948907528782,
+            0.4109788526735811,
+            0.07820306835755525
+          ],
+          "red_position": [
+            -0.30772273553669627,
+            0.3517999698733739,
+            0.07606789230632563
+          ],
+          "ball_position": [
+            -0.47440161107506457,
+            0.8119829748432673,
+            0.04799317178187481
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.14178299836329
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914679340149874
+          ],
+          "blue_ball_goal_distance": 1.9331946007523673,
+          "red_ball_goal_distance": 1.1438116609275206,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1150,
+          "time": 2.3000000000000003,
+          "blue_position": [
+            -0.5462133722447193,
+            0.42490435376994706,
+            0.07522996570547995
+          ],
+          "red_position": [
+            -0.2890034683821103,
+            0.35744506607086807,
+            0.07871419475389953
+          ],
+          "ball_position": [
+            -0.5214401397209522,
+            0.7909866478683467,
+            0.04797282138016414
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            11.900802844828178
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914157367056433
+          ],
+          "blue_ball_goal_distance": 1.9674466839291598,
+          "red_ball_goal_distance": 1.0959347328799158,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1200,
+          "time": 2.4,
+          "blue_position": [
+            -0.5454254086515804,
+            0.44869863029781154,
+            0.07533463113628552
+          ],
+          "red_position": [
+            -0.25883939554117585,
+            0.3752351209710506,
+            0.07818184845244887
+          ],
+          "ball_position": [
+            -0.5684792050998876,
+            0.7699913145582385,
+            0.047970740248916864
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            11.716627666043046
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914515771308565
+          ],
+          "blue_ball_goal_distance": 2.002439011850757,
+          "red_ball_goal_distance": 1.0484028167028225,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1250,
+          "time": 2.5,
+          "blue_position": [
+            -0.5413990638672268,
+            0.47485784377388257,
+            0.07539858958902147
+          ],
+          "red_position": [
+            -0.23588091879454062,
+            0.37814847433236487,
+            0.09199058604685584
+          ],
+          "ball_position": [
+            -0.6155182553106181,
+            0.7489959880182805,
+            0.047999240022908354
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            11.615789227656883
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914718634157417
+          ],
+          "blue_ball_goal_distance": 2.0381325880038546,
+          "red_ball_goal_distance": 1.0012646898262842,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1300,
+          "time": 2.6,
+          "blue_position": [
+            -0.5361957516323045,
+            0.5044657657942874,
+            0.07545542152086851
+          ],
+          "red_position": [
+            -0.21977992818844286,
+            0.3581693976190452,
+            0.07618278262712018
+          ],
+          "ball_position": [
+            -0.6625573653420851,
+            0.728000634778041,
+            0.047972821510540865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            11.598272700870965
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91482893252585
+          ],
+          "blue_ball_goal_distance": 2.0744912730310565,
+          "red_ball_goal_distance": 0.9545786145365598,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1350,
+          "time": 2.7,
+          "blue_position": [
+            -0.5311772103311141,
+            0.536894544138939,
+            0.0754130295798825
+          ],
+          "red_position": [
+            -0.24031336965654598,
+            0.3253811116891946,
+            0.07924011669015536
+          ],
+          "ball_position": [
+            -0.7095964210148547,
+            0.7070053058001663,
+            0.04797074024891723
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            11.678521062111258
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914933532335425
+          ],
+          "blue_ball_goal_distance": 2.111480622914808,
+          "red_ball_goal_distance": 0.9084144127812205,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1400,
+          "time": 2.8000000000000003,
+          "blue_position": [
+            -0.527478716200249,
+            0.5711206404951404,
+            0.07523297839106116
+          ],
+          "red_position": [
+            -0.27425265498338325,
+            0.3000189022932363,
+            0.07600478160226683
+          ],
+          "ball_position": [
+            -0.7566354615190757,
+            0.6860099835925948,
+            0.047999240022908354
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            11.819059527935167
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914959179054875
+          ],
+          "blue_ball_goal_distance": 2.149068100527699,
+          "red_ball_goal_distance": 0.8628558035547209,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1450,
+          "time": 2.9,
+          "blue_position": [
+            -0.5267752122600695,
+            0.6060023757526438,
+            0.07523424916374091
+          ],
+          "red_position": [
+            -0.317173384038822,
+            0.2642278393045501,
+            0.07542866040556966
+          ],
+          "ball_position": [
+            -0.8036745618440209,
+            0.6650146346847474,
+            0.047972821510540865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            11.98991783149362
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912765602090474
+          ],
+          "blue_ball_goal_distance": 2.18722292965778,
+          "red_ball_goal_distance": 0.8180039042568034,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1500,
+          "time": 3.0,
+          "blue_position": [
+            -0.5298537161700083,
+            0.6409327513775235,
+            0.07524305443611282
+          ],
+          "red_position": [
+            -0.3669382532534198,
+            0.22086761320626477,
+            0.07564657814790277
+          ],
+          "ball_position": [
+            -0.8507136078102797,
+            0.6440193100392599,
+            0.04797074024891723
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.148432636507927
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912077531410183
+          ],
+          "blue_ball_goal_distance": 2.2259158452671435,
+          "red_ball_goal_distance": 0.7739817040619957,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1550,
+          "time": 3.1,
+          "blue_position": [
+            -0.5370168322817311,
+            0.6754349871037744,
+            0.07525258246270038
+          ],
+          "red_position": [
+            -0.4165061380753479,
+            0.17296613112607215,
+            0.07553224825236515
+          ],
+          "ball_position": [
+            -0.8977526386079935,
+            0.6230239921640737,
+            0.04799924002290835
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.266126414449062
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912745415236287
+          ],
+          "blue_ball_goal_distance": 2.2651193014444377,
+          "red_ball_goal_distance": 0.7309390809795375,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1600,
+          "time": 3.2,
+          "blue_position": [
+            -0.5482358413256595,
+            0.708917342997992,
+            0.07527004299669114
+          ],
+          "red_position": [
+            -0.4632222003701819,
+            0.12235388412965258,
+            0.07554700810601826
+          ],
+          "ball_position": [
+            -0.9447917292264185,
+            0.6020286475886166,
+            0.04797282151054087
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.331606961706441
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91336097827024
+          ],
+          "blue_ball_goal_distance": 2.30480730885505,
+          "red_ball_goal_distance": 0.6890595600616781,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1650,
+          "time": 3.3000000000000003,
+          "blue_position": [
+            -0.5574442164146647,
+            0.7200305220639235,
+            0.07541556030092701
+          ],
+          "red_position": [
+            -0.5074462496545121,
+            0.06914691987357205,
+            0.07548255251770562
+          ],
+          "ball_position": [
+            -0.9918307654861691,
+            0.5810333272755147,
+            0.04797074024891723
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.339829500200864
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913304586915174
+          ],
+          "blue_ball_goal_distance": 2.3449551710884218,
+          "red_ball_goal_distance": 0.648568604794545,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1700,
+          "time": 3.4,
+          "blue_position": [
+            -0.5651412439124873,
+            0.7222691973293505,
+            0.07625843507011494
+          ],
+          "red_position": [
+            -0.548722937175588,
+            0.013573745125093422,
+            0.07547524527295528
+          ],
+          "ball_position": [
+            -1.0388697865773777,
+            0.5600380137327133,
+            0.047999240022908354
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.335728973155554
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913956852651992
+          ],
+          "blue_ball_goal_distance": 2.385539700765237,
+          "red_ball_goal_distance": 0.6097428610905766,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1750,
+          "time": 3.5,
+          "blue_position": [
+            -0.5732215820972918,
+            0.7248031194562045,
+            0.07583833593972568
+          ],
+          "red_position": [
+            -0.5872326779333535,
+            -0.044229009944301706,
+            0.07543521622144163
+          ],
+          "ball_position": [
+            -1.0859088674892847,
+            0.5390426734896469,
+            0.047972821510540865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.343659377142153
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913643097182934
+          ],
+          "blue_ball_goal_distance": 2.426539052458727,
+          "red_ball_goal_distance": 0.5729209121354867,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1800,
+          "time": 3.6,
+          "blue_position": [
+            -0.580252827135445,
+            0.7282739421011785,
+            0.07565378060859868
+          ],
+          "red_position": [
+            -0.6224921248385422,
+            -0.10374642318203968,
+            0.07547078749152908
+          ],
+          "ball_position": [
+            -1.132947894042528,
+            0.5180473575089295,
+            0.04797074024891723
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.33828136485949
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913431669663375
+          ],
+          "blue_ball_goal_distance": 2.467932455312798,
+          "red_ball_goal_distance": 0.5385140541234854,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1850,
+          "time": 3.7,
+          "blue_position": [
+            -0.5885444270222165,
+            0.7325627249666428,
+            0.07561525451624
+          ],
+          "red_position": [
+            -0.6547884647805328,
+            -0.16515533925139103,
+            0.07542924031799843
+          ],
+          "ball_position": [
+            -1.1799869054272334,
+            0.49705204829851146,
+            0.047999240022908354
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.321242714380858
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91331154064592
+          ],
+          "blue_ball_goal_distance": 2.5097004429993635,
+          "red_ball_goal_distance": 0.5070141593720702,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1900,
+          "time": 3.8000000000000003,
+          "blue_position": [
+            -0.5967039444339377,
+            0.7372848922603753,
+            0.07567007467257635
+          ],
+          "red_position": [
+            -0.6836100826949973,
+            -0.2281467230114364,
+            0.07544199308190705
+          ],
+          "ball_position": [
+            -1.227025976632625,
+            0.4760567123878338,
+            0.047972821510540865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.28462113019961
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913270999322663
+          ],
+          "blue_ball_goal_distance": 2.551824688516098,
+          "red_ball_goal_distance": 0.47899503187532116,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1950,
+          "time": 3.9,
+          "blue_position": [
+            -0.5958439385304021,
+            0.7371414056266329,
+            0.07572836257857836
+          ],
+          "red_position": [
+            -0.7090757638079874,
+            -0.2927309805757841,
+            0.07541097994844037
+          ],
+          "ball_position": [
+            -1.274064993479364,
+            0.455061400739501,
+            0.04797074024891723
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.228616296375336
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91327382147273
+          ],
+          "blue_ball_goal_distance": 2.5942877383512686,
+          "red_ball_goal_distance": 0.45510010189561234,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2000,
+          "time": 4.0,
+          "blue_position": [
+            -0.5958933440483634,
+            0.7369322292704985,
+            0.07558393461010601
+          ],
+          "red_position": [
+            -0.7309557735080672,
+            -0.3585667222138072,
+            0.07538931693796096
+          ],
+          "ball_position": [
+            -1.3211039951575674,
+            0.4340660958614657,
+            0.04799924002290835
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.236558969346014
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91323604015969
+          ],
+          "blue_ball_goal_distance": 2.637073258216592,
+          "red_ball_goal_distance": 0.4360079288204843,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2050,
+          "time": 4.1,
+          "blue_position": [
+            -0.5959326244641971,
+            0.736958513047958,
+            0.0755812822633587
+          ],
+          "red_position": [
+            -0.7491565310020354,
+            -0.42543662676128446,
+            0.07537766838471217
+          ],
+          "ball_position": [
+            -1.3681430566564452,
+            0.4130707642831761,
+            0.04797282151054087
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.2355243303152
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913443339888858
+          ],
+          "blue_ball_goal_distance": 2.6801658726323687,
+          "red_ball_goal_distance": 0.4223702815566319,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2100,
+          "time": 4.2,
+          "blue_position": [
+            -0.595950992383189,
+            0.7369810198182963,
+            0.07558731128752919
+          ],
+          "red_position": [
+            -0.7635337730629259,
+            -0.4932841729873932,
+            0.0753536231121508
+          ],
+          "ball_position": [
+            -1.4151820637966817,
+            0.39207545696722634,
+            0.04797074024891723
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.23551108468753
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.9132928462693
+          ],
+          "blue_ball_goal_distance": 2.7235509029514025,
+          "red_ball_goal_distance": 0.4147256374139287,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2150,
+          "time": 4.3,
+          "blue_position": [
+            -0.595955914419767,
+            0.7369838316709098,
+            0.07557491112397109
+          ],
+          "red_position": [
+            -0.77439565468972,
+            -0.5620207934031913,
+            0.07531115461707406
+          ],
+          "ball_position": [
+            -1.4622210557683861,
+            0.3710801564215728,
+            0.047999240022908354
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.235432414268466
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91298462451804
+          ],
+          "blue_ball_goal_distance": 2.767214628681581,
+          "red_ball_goal_distance": 0.4134065742767091,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2200,
+          "time": 4.4,
+          "blue_position": [
+            -0.5959676965122505,
+            0.7369683919568053,
+            0.0755784194644575
+          ],
+          "red_position": [
+            -0.7818160983168683,
+            -0.6312932954099987,
+            0.07530889509021728
+          ],
+          "ball_position": [
+            -1.5092601075607512,
+            0.35008482917567074,
+            0.047972821510540865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.235669329608413
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912756093916173
+          ],
+          "blue_ball_goal_distance": 2.811144132777395,
+          "red_ball_goal_distance": 0.4184729197184996,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2250,
+          "time": 4.5,
+          "blue_position": [
+            -0.595994065005031,
+            0.7369394564838021,
+            0.07556969030414329
+          ],
+          "red_position": [
+            -0.7784305176045203,
+            -0.6814244114355849,
+            0.07999187739799717
+          ],
+          "ball_position": [
+            -1.5562991049944876,
+            0.3290895261921034,
+            0.04797074024891723
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.235547431270433
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913001740674723
+          ],
+          "blue_ball_goal_distance": 2.8553270441828333,
+          "red_ball_goal_distance": 0.4296988616113592,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2300,
+          "time": 4.6000000000000005,
+          "blue_position": [
+            -0.5960255688559166,
+            0.736919232414518,
+            0.07557622782134557
+          ],
+          "red_position": [
+            -0.7671006497899852,
+            -0.693725527752729,
+            0.07727210964067724
+          ],
+          "ball_position": [
+            -1.5910378010497341,
+            0.2984142202168572,
+            0.04798612385231807
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.235431675730325
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913523613129612
+          ],
+          "blue_ball_goal_distance": 2.8865046512839934,
+          "red_ball_goal_distance": 0.4310400915338258,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2350,
+          "time": 4.7,
+          "blue_position": [
+            -0.5960679991875719,
+            0.736927881905578,
+            0.07557747179863927
+          ],
+          "red_position": [
+            -0.7635356504346111,
+            -0.6985425531702724,
+            0.07599169905085212
+          ],
+          "ball_position": [
+            -1.6122825583788083,
+            0.25766578506305,
+            0.048005650778132895
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.413537165349425
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913852461417704
+          ],
+          "blue_ball_goal_distance": 2.903737256415329,
+          "red_ball_goal_distance": 0.4204799108101646,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2387,
+          "time": 4.774,
+          "blue_position": [
+            -0.5961011664889896,
+            0.7369186909189319,
+            0.07556935450164076
+          ],
+          "red_position": [
+            -0.7631903609315331,
+            -0.6983957202220379,
+            0.07598679030220144
+          ],
+          "ball_position": [
+            -1.6280037415320514,
+            0.22751198955595098,
+            0.047972821510533885
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.413773198713592
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91410014542212
+          ],
+          "blue_ball_goal_distance": 2.916890033264216,
+          "red_ball_goal_distance": 0.4157743492713493,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": "red"
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "context": {
+        "cycle": 71,
+        "total_cycles": 100,
+        "active_role": "red",
+        "active_individual_index": 0,
+        "population_size": 256,
+        "opponent_champion_cycle": 71,
+        "scheduled_physics_steps_before": 658944000,
+        "total_planned_physics_steps": 921600000
+      },
+      "trial_index": 1,
+      "planned_seconds": 12.0,
+      "elapsed_seconds": 8.734,
+      "simulation_steps": 4367,
+      "termination_reason": "goal",
+      "scoring_player": "blue",
+      "goal_side": "right",
+      "first_goal_step": 4367,
+      "ball_initial_position": [
+        0.0,
+        0.0,
+        0.55
+      ],
+      "ball_final_position": [
+        1.3283916227337982,
+        -0.0933547119458108,
+        0.04799567708847798
+      ],
+      "ball_path_length": 2.650536394132552,
+      "maximum_ball_speed": 3.1468576753579507,
+      "blue": {
+        "role": "blue",
+        "initial_position": [
+          -0.9212802380071229,
+          -1.1394742419159038e-09,
+          0.07514309926737531
+        ],
+        "final_position": [
+          1.1432084638650166,
+          -0.17353342059193422,
+          0.07514279091025097
+        ],
+        "path_length": 2.3594657314489527,
+        "maximum_speed": 0.2958494842404334,
+        "maximum_tilt_degrees": 3.0693752027837404,
+        "initial_target_goal_distance": 2.201280238007123,
+        "final_target_goal_distance": 0.2209655457769505,
+        "minimum_target_goal_distance": 0.2209655457769505,
+        "initial_ball_target_distance": 1.28,
+        "final_ball_target_distance": 0.10515156391274244,
+        "minimum_ball_target_distance": 0.10515156391274244,
+        "minimum_ball_distance": 0.1660827083373497,
+        "ball_contact_events": 3,
+        "ball_contact_seconds": 0.014,
+        "ball_proximity_seconds": 2.899999999999902,
+        "opponent_contact_events": 0,
+        "mean_control_effort": 0.37040025783929253,
+        "maximum_control_effort": 0.4023345624736098,
+        "invalid_state": false,
+        "out_of_bounds": false
+      },
+      "red": {
+        "role": "red",
+        "initial_position": [
+          0.9212802380071229,
+          1.139474241938919e-09,
+          0.07514309926737531
+        ],
+        "final_position": [
+          1.170421476838205,
+          0.17190873105519602,
+          0.13185433676881947
+        ],
+        "path_length": 1.47078625328729,
+        "maximum_speed": 0.8118854948743738,
+        "maximum_tilt_degrees": 29.66568553779926,
+        "initial_target_goal_distance": 2.201280238007123,
+        "final_target_goal_distance": 2.456444183359951,
+        "minimum_target_goal_distance": 2.201280238007123,
+        "initial_ball_target_distance": 1.28,
+        "final_ball_target_distance": 2.6100616773920002,
+        "minimum_ball_target_distance": 1.28,
+        "minimum_ball_distance": 0.30873817578495755,
+        "ball_contact_events": 0,
+        "ball_contact_seconds": 0.0,
+        "ball_proximity_seconds": 0.46200000000000035,
+        "opponent_contact_events": 0,
+        "mean_control_effort": 0.9547658130244706,
+        "maximum_control_effort": 0.9696995347017453,
+        "invalid_state": false,
+        "out_of_bounds": false
+      },
+      "trace": [
+        {
+          "step": 50,
+          "time": 0.1,
+          "blue_position": [
+            -0.9087041520462225,
+            0.000518063812926394,
+            0.07419790952507346
+          ],
+          "red_position": [
+            0.9528333248204396,
+            -0.005364625173547319,
+            0.07647985653885724
+          ],
+          "ball_position": [
+            0.008990869319407983,
+            -0.019531207572634813,
+            0.5019310000000001
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.411891284959648
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            4.1544244683459155
+          ],
+          "blue_ball_goal_distance": 1.2711591868616139,
+          "red_ball_goal_distance": 1.2891388324218802,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 100,
+          "time": 0.2,
+          "blue_position": [
+            -0.8871614364794537,
+            0.0006122482813823398,
+            0.07527148202222075
+          ],
+          "red_position": [
+            0.9823440689408759,
+            0.015588273367996602,
+            0.08652343552420996
+          ],
+          "ball_position": [
+            0.018165225767783476,
+            -0.03946101121818054,
+            0.35576200000000013
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.407453128828571
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            12.190921749900681
+          ],
+          "blue_ball_goal_distance": 1.2624516501110172,
+          "red_ball_goal_distance": 1.2987648458435739,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 150,
+          "time": 0.3,
+          "blue_position": [
+            -0.8641483761843991,
+            0.0001030296278532194,
+            0.07515894502890469
+          ],
+          "red_position": [
+            0.9993028638456065,
+            0.013922371300603576,
+            0.08413640799958541
+          ],
+          "ball_position": [
+            0.027339582216158967,
+            -0.059390814863726264,
+            0.11149299999999983
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.426592147730123
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            18.460143969334304
+          ],
+          "blue_ball_goal_distance": 1.2540675385211772,
+          "red_ball_goal_distance": 1.3086879124219413,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 200,
+          "time": 0.4,
+          "blue_position": [
+            -0.8408836709509796,
+            -0.001092512485906734,
+            0.07515045718948112
+          ],
+          "red_position": [
+            0.9996358663638855,
+            -0.013893803231398865,
+            0.08046907518366246
+          ],
+          "ball_position": [
+            0.044564321335160355,
+            -0.08537674627536075,
+            0.11761875265118961
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.487011747725607
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.690242084008915
+          ],
+          "blue_ball_goal_distance": 1.2383822127770654,
+          "red_ball_goal_distance": 1.327313011372465,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 250,
+          "time": 0.5,
+          "blue_position": [
+            -0.8192201379952936,
+            -0.0029581022784148374,
+            0.07516145509844399
+          ],
+          "red_position": [
+            1.0241925029691754,
+            -0.0011241553919696438,
+            0.08836180714807762
+          ],
+          "ball_position": [
+            0.06423843832660575,
+            -0.11320497362770522,
+            0.13211898843773545
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            4.746592051781828
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.851612245030736
+          ],
+          "blue_ball_goal_distance": 1.2210206963424413,
+          "red_ball_goal_distance": 1.3489967921121242,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 300,
+          "time": 0.6,
+          "blue_position": [
+            -0.7972284345405333,
+            -0.005845894796810495,
+            0.07515558990986172
+          ],
+          "red_position": [
+            1.0335232089791928,
+            0.028226758360004576,
+            0.07664072467861618
+          ],
+          "ball_position": [
+            0.08391255531805084,
+            -0.1410332009800497,
+            0.048519224224281364
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            4.891573308150463
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.880177466678532
+          ],
+          "blue_ball_goal_distance": 1.204373504816705,
+          "red_ball_goal_distance": 1.3711848242789497,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 350,
+          "time": 0.7000000000000001,
+          "blue_position": [
+            -0.7751439450974286,
+            -0.009915275844381725,
+            0.07515628275911251
+          ],
+          "red_position": [
+            1.0505575209411375,
+            0.06552045412702973,
+            0.09351158000878515
+          ],
+          "ball_position": [
+            0.10576381513321814,
+            -0.17057466787792105,
+            0.06823077054979322
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.046395300977604
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.89023153438945
+          ],
+          "blue_ball_goal_distance": 1.1865607170187955,
+          "red_ball_goal_distance": 1.3962224280730613,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 400,
+          "time": 0.8,
+          "blue_position": [
+            -0.7533046700469171,
+            -0.015154245133892817,
+            0.07515648436330022
+          ],
+          "red_position": [
+            1.0756558304858936,
+            0.08029983287599787,
+            0.08890168890693123
+          ],
+          "ball_position": [
+            0.12796625807746143,
+            -0.20041283695977252,
+            0.04848822741630678
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.071259113184414
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.892888043906993
+          ],
+          "blue_ball_goal_distance": 1.1693361568626495,
+          "red_ball_goal_distance": 1.4221583206882815,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 450,
+          "time": 0.9,
+          "blue_position": [
+            -0.7314716197574562,
+            -0.0216448733112844,
+            0.0751536725852597
+          ],
+          "red_position": [
+            1.096960005335562,
+            0.07700366430812672,
+            0.07873011869387082
+          ],
+          "ball_position": [
+            0.1505772830948612,
+            -0.23062260276756866,
+            0.04796915563703121
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.221625431979486
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.89417540215316
+          ],
+          "blue_ball_goal_distance": 1.1527282673590826,
+          "red_ball_goal_distance": 1.4490473242149005,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 500,
+          "time": 1.0,
+          "blue_position": [
+            -0.7097007826876274,
+            -0.02936615097959619,
+            0.07515005795507639
+          ],
+          "red_position": [
+            1.0871430515847098,
+            0.08725619160111975,
+            0.07863874067976141
+          ],
+          "ball_position": [
+            0.17322301044612692,
+            -0.2608705735824339,
+            0.04795983197760872
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.389323890827299
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.90118284087751
+          ],
+          "blue_ball_goal_distance": 1.1371054308054123,
+          "red_ball_goal_distance": 1.4764520223330428,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 550,
+          "time": 1.1,
+          "blue_position": [
+            -0.6880247892102248,
+            -0.03827073268416469,
+            0.07514716519682775
+          ],
+          "red_position": [
+            1.0677692140971653,
+            0.10386777321140714,
+            0.08140157369236052
+          ],
+          "ball_position": [
+            0.19586868517260522,
+            -0.2911184741006597,
+            0.047976357407620164
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.564602181114768
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.90884209866703
+          ],
+          "blue_ball_goal_distance": 1.1225376046048847,
+          "red_ball_goal_distance": 1.5043065983488244,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 600,
+          "time": 1.2,
+          "blue_position": [
+            -0.6664893498800422,
+            -0.04827916351121827,
+            0.075145270008087
+          ],
+          "red_position": [
+            1.0699893593001164,
+            0.1271925141930034,
+            0.07760077802606785
+          ],
+          "ball_position": [
+            0.21851440838223396,
+            -0.3213664393779855,
+            0.04796921305515423
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.728832826413527
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913843876574262
+          ],
+          "blue_ball_goal_distance": 1.109066296291887,
+          "red_ball_goal_distance": 1.532586643713053,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 650,
+          "time": 1.3,
+          "blue_position": [
+            -0.6451264513476829,
+            -0.05930087231393268,
+            0.0751440857803314
+          ],
+          "red_position": [
+            1.0922637284635643,
+            0.13791972770308553,
+            0.07747096685883023
+          ],
+          "ball_position": [
+            0.24116008370002895,
+            -0.3516143406860348,
+            0.04798907752003583
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            5.880806554467533
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.905778956155437
+          ],
+          "blue_ball_goal_distance": 1.0967319710276553,
+          "red_ball_goal_distance": 1.561268921364399,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 700,
+          "time": 1.4000000000000001,
+          "blue_position": [
+            -0.6239631204597142,
+            -0.07124431317298509,
+            0.07514368673660345
+          ],
+          "red_position": [
+            1.125727718737454,
+            0.13436593399541522,
+            0.07622844667274964
+          ],
+          "ball_position": [
+            0.26380579982383634,
+            -0.3818622964988062,
+            0.047986014870128456
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.020163477482441
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91332416125792
+          ],
+          "blue_ball_goal_distance": 1.0855733351363301,
+          "red_ball_goal_distance": 1.5903317770380674,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 750,
+          "time": 1.5,
+          "blue_position": [
+            -0.6030137059988854,
+            -0.0840242446063806,
+            0.07514329534826517
+          ],
+          "red_position": [
+            1.1696766657924074,
+            0.12193661032326676,
+            0.07549323018100716
+          ],
+          "ball_position": [
+            0.2864514852725969,
+            -0.41211021133881925,
+            0.04799948022612302
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.147540094926811
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91468095627188
+          ],
+          "blue_ball_goal_distance": 1.0756270159338484,
+          "red_ball_goal_distance": 1.6197546363577575,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 800,
+          "time": 1.6,
+          "blue_position": [
+            -0.582284797993151,
+            -0.09755994178263637,
+            0.07514293948124787
+          ],
+          "red_position": [
+            1.224881416519696,
+            0.10362205000507681,
+            0.07567247052432746
+          ],
+          "ball_position": [
+            0.30909719452313145,
+            -0.44235815797093786,
+            0.048000155099635865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.263464863215358
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912694413951847
+          ],
+          "blue_ball_goal_distance": 1.0669268942182943,
+          "red_ball_goal_distance": 1.6495183034949108,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 850,
+          "time": 1.7,
+          "blue_position": [
+            -0.5617773667613329,
+            -0.11177670373975493,
+            0.07514268679935349
+          ],
+          "red_position": [
+            1.2726397008959693,
+            0.09314713896697029,
+            0.07696454547444201
+          ],
+          "ball_position": [
+            0.33174289235064525,
+            -0.47260608934529147,
+            0.048004099590723395
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.368769325929957
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91448675327171
+          ],
+          "blue_ball_goal_distance": 1.0595036847004213,
+          "red_ball_goal_distance": 1.6796046161906895,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 900,
+          "time": 1.8,
+          "blue_position": [
+            -0.5414881365898048,
+            -0.12660691540502483,
+            0.07514267661925957
+          ],
+          "red_position": [
+            1.2830283197094337,
+            0.10852307290211266,
+            0.07914197292699816
+          ],
+          "ball_position": [
+            0.35438858437479204,
+            -0.5028540129680686,
+            0.04797505532914328
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.463985278059102
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.903450424201964
+          ],
+          "blue_ball_goal_distance": 1.0533843795565758,
+          "red_ball_goal_distance": 1.7099965506084296,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 950,
+          "time": 1.9000000000000001,
+          "blue_position": [
+            -0.5214116478212554,
+            -0.1419885953828696,
+            0.07514271711894795
+          ],
+          "red_position": [
+            1.2851130885247974,
+            0.11119418436854268,
+            0.07914380826493787
+          ],
+          "ball_position": [
+            0.37703429458105636,
+            -0.5331019608767589,
+            0.047969478955323774
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.549955278392652
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91273206584001
+          ],
+          "blue_ball_goal_distance": 1.0485918013475863,
+          "red_ball_goal_distance": 1.7406781305308527,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1000,
+          "time": 2.0,
+          "blue_position": [
+            -0.5015394349819792,
+            -0.1578633996981361,
+            0.07514276519332427
+          ],
+          "red_position": [
+            1.2843279530447966,
+            0.10978600532725148,
+            0.07838441834632918
+          ],
+          "ball_position": [
+            0.399679968302683,
+            -0.5633498600528017,
+            0.047968748763628076
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.627143284775947
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914575211901322
+          ],
+          "blue_ball_goal_distance": 1.0451442115943026,
+          "red_ball_goal_distance": 1.7716342344679428,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1050,
+          "time": 2.1,
+          "blue_position": [
+            -0.4818602872907759,
+            -0.17417739597910173,
+            0.0751428044132801
+          ],
+          "red_position": [
+            1.2832394446726063,
+            0.10770414231754025,
+            0.07746658879768539
+          ],
+          "ball_position": [
+            0.42232568193102327,
+            -0.5935978125323702,
+            0.04795983197509136
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.696236038011143
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.911035985865958
+          ],
+          "blue_ball_goal_distance": 1.0430549357144614,
+          "red_ball_goal_distance": 1.802850823114641,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1100,
+          "time": 2.2,
+          "blue_position": [
+            -0.4623615715090376,
+            -0.1908814090489969,
+            0.07514283517877542
+          ],
+          "red_position": [
+            1.2816958446250177,
+            0.10546933611673663,
+            0.07627853432838759
+          ],
+          "ball_position": [
+            0.44497134332518695,
+            -0.6238456952425807,
+            0.047976357407620226
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.757903007614313
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914242307419265
+          ],
+          "blue_ball_goal_distance": 1.0423321490488728,
+          "red_ball_goal_distance": 1.8343144732476486,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1150,
+          "time": 2.3000000000000003,
+          "blue_position": [
+            -0.44302999913529906,
+            -0.20793123423455284,
+            0.07514286088770845
+          ],
+          "red_position": [
+            1.280958082911241,
+            0.10628867785733986,
+            0.07641662384397205
+          ],
+          "ball_position": [
+            0.46761705320247543,
+            -0.6540936427118578,
+            0.04796921305515423
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.812848459000925
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.900176152894616
+          ],
+          "blue_ball_goal_distance": 1.0429786889881774,
+          "red_ball_goal_distance": 1.8660128236644493,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1200,
+          "time": 2.4,
+          "blue_position": [
+            -0.423852185247648,
+            -0.22528742761738074,
+            0.07514288296078002
+          ],
+          "red_position": [
+            1.2801588237012342,
+            0.10781118348141017,
+            0.07664049061632476
+          ],
+          "ball_position": [
+            0.49026271518795844,
+            -0.6843415262118958,
+            0.047989077520035825
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.86176646248509
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912111938851744
+          ],
+          "blue_ball_goal_distance": 1.0449920112232067,
+          "red_ball_goal_distance": 1.897933983383687,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1250,
+          "time": 2.5,
+          "blue_position": [
+            -0.40481510363023043,
+            -0.24291481339242726,
+            0.07514290160565068
+          ],
+          "red_position": [
+            1.2789038787804201,
+            0.1092966545043036,
+            0.0768132096070746
+          ],
+          "ball_position": [
+            0.5129084179794298,
+            -0.7145894642166236,
+            0.047986014870128456
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.905245408621852
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914399881173622
+          ],
+          "blue_ball_goal_distance": 1.0483642485206286,
+          "red_ball_goal_distance": 1.9300670189480218,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1300,
+          "time": 2.6,
+          "blue_position": [
+            -0.3859061843065792,
+            -0.2607822709950485,
+            0.07514291727038
+          ],
+          "red_position": [
+            1.2769341537895378,
+            0.11088723041154497,
+            0.07702626486303009
+          ],
+          "ball_position": [
+            0.535554090095872,
+            -0.7448373612486173,
+            0.04799948022612302
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.943913651551846
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914274414973733
+          ],
+          "blue_ball_goal_distance": 1.053082336517325,
+          "red_ball_goal_distance": 1.962401423963928,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1350,
+          "time": 2.7,
+          "blue_position": [
+            -0.3671136394464544,
+            -0.27886217319058554,
+            0.07514293064998975
+          ],
+          "red_position": [
+            1.274547138705086,
+            0.11406250035809015,
+            0.07752479797377812
+          ],
+          "ball_position": [
+            0.5581997860140747,
+            -0.775085290072697,
+            0.048000155099635865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            6.978248051311535
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914800732977433
+          ],
+          "blue_ball_goal_distance": 1.059128299969935,
+          "red_ball_goal_distance": 1.9949274824387142,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1400,
+          "time": 2.8000000000000003,
+          "blue_position": [
+            -0.34842633525856054,
+            -0.2971302075002063,
+            0.07514294191239611
+          ],
+          "red_position": [
+            1.2723978515347343,
+            0.11644660723434548,
+            0.07768153059431572
+          ],
+          "ball_position": [
+            0.5808454705092634,
+            -0.8053332036390212,
+            0.048004099590723395
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.008796183888755
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914914328500416
+          ],
+          "blue_ball_goal_distance": 1.066479547385182,
+          "red_ball_goal_distance": 2.027635922447206,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1450,
+          "time": 2.9,
+          "blue_position": [
+            -0.3298341174782167,
+            -0.3155647321020454,
+            0.07514295172154445
+          ],
+          "red_position": [
+            1.2714097413137209,
+            0.11753739973902413,
+            0.07746846726744776
+          ],
+          "ball_position": [
+            0.5905236171226611,
+            -0.8048745709322733,
+            0.04794888972598184
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.035885995218241
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91491488683154
+          ],
+          "blue_ball_goal_distance": 1.059811661324327,
+          "red_ball_goal_distance": 2.0363402655614937,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1500,
+          "time": 3.0,
+          "blue_position": [
+            -0.30961115984989623,
+            -0.33563700710823574,
+            0.0751817404838672
+          ],
+          "red_position": [
+            1.2702529799306241,
+            0.11863311991929416,
+            0.07747936332605887
+          ],
+          "ball_position": [
+            0.5975637812517498,
+            -0.795294982176952,
+            0.047976357484025664
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.827066440752517
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91494199586422
+          ],
+          "blue_ball_goal_distance": 1.0479567268428827,
+          "red_ball_goal_distance": 2.0390536680882647,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1550,
+          "time": 3.1,
+          "blue_position": [
+            -0.28875237994681296,
+            -0.3563068109894534,
+            0.07515029823828048
+          ],
+          "red_position": [
+            1.2689142798476039,
+            0.12011730294863662,
+            0.07748956249200117
+          ],
+          "ball_position": [
+            0.6046057547563732,
+            -0.785717720777713,
+            0.04796921305515502
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.82846340894066
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914984870235415
+          ],
+          "blue_ball_goal_distance": 1.0361031431533891,
+          "red_ball_goal_distance": 2.041835249868354,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1600,
+          "time": 3.2,
+          "blue_position": [
+            -0.2673217098254319,
+            -0.37650932866742665,
+            0.07514304028466526
+          ],
+          "red_position": [
+            1.267969774326594,
+            0.12107947848505508,
+            0.07760719143676838
+          ],
+          "ball_position": [
+            0.6116477133683972,
+            -0.7761404796327879,
+            0.04798907752003583
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.833112828439905
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914993214543287
+          ],
+          "blue_ball_goal_distance": 1.024250371330324,
+          "red_ball_goal_distance": 2.0446821551567615,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1650,
+          "time": 3.3000000000000003,
+          "blue_position": [
+            -0.24524688645292922,
+            -0.39602918252932195,
+            0.07514277543544827
+          ],
+          "red_position": [
+            1.2669605740666559,
+            0.12182881307672229,
+            0.07739787873644349
+          ],
+          "ball_position": [
+            0.6186896846695655,
+            -0.7665632212303067,
+            0.047986014870128456
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.83713778755751
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.9149926047574
+          ],
+          "blue_ball_goal_distance": 1.0123983925833855,
+          "red_ball_goal_distance": 2.047594122577421,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1700,
+          "time": 3.4,
+          "blue_position": [
+            -0.22249496601921542,
+            -0.4147453255018771,
+            0.07514278930951035
+          ],
+          "red_position": [
+            1.26615045655886,
+            0.1221545680553211,
+            0.07729079385985074
+          ],
+          "ball_position": [
+            0.6257316464319407,
+            -0.7569859758008239,
+            0.04799948022612302
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.839821660400293
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914995787008742
+          ],
+          "blue_ball_goal_distance": 1.0005472732658787,
+          "red_ball_goal_distance": 2.0505708658252515,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1750,
+          "time": 3.5,
+          "blue_position": [
+            -0.19905564431494796,
+            -0.43258835925218503,
+            0.07514361930966591
+          ],
+          "red_position": [
+            1.265284879606308,
+            0.12192802053749419,
+            0.0770838981396814
+          ],
+          "ball_position": [
+            0.6327736155957778,
+            -0.7474087203051667,
+            0.048000155099635865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.84091374674874
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914993038214952
+          ],
+          "blue_ball_goal_distance": 0.988697015195843,
+          "red_ball_goal_distance": 2.0536121103332907,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1800,
+          "time": 3.6,
+          "blue_position": [
+            -0.17495155053434985,
+            -0.4495070968658588,
+            0.07514519601364276
+          ],
+          "red_position": [
+            1.2644781394770912,
+            0.12085946916010236,
+            0.07660392965933671
+          ],
+          "ball_position": [
+            0.6398155812074828,
+            -0.7378314696404987,
+            0.048004099590723395
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.840130127179762
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914982989382622
+          ],
+          "blue_ball_goal_distance": 0.9768476686037446,
+          "red_ball_goal_distance": 2.0567175653061565,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1850,
+          "time": 3.7,
+          "blue_position": [
+            -0.15021591800278258,
+            -0.4654659022441575,
+            0.07514658461526315
+          ],
+          "red_position": [
+            1.2636804181801218,
+            0.11903368696530886,
+            0.07592727541251065
+          ],
+          "ball_position": [
+            0.6468575450145579,
+            -0.7282542214301737,
+            0.04797505532914328
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.83762676038074
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.912681332210518
+          ],
+          "blue_ball_goal_distance": 0.9649992639043105,
+          "red_ball_goal_distance": 2.0598869410262295,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1900,
+          "time": 3.8000000000000003,
+          "blue_position": [
+            -0.12488643642760872,
+            -0.4804374274353493,
+            0.07514768991507885
+          ],
+          "red_position": [
+            1.2609812566742478,
+            0.11771202472606947,
+            0.0756376235926597
+          ],
+          "ball_position": [
+            0.653899514475592,
+            -0.718676965530322,
+            0.047969478955323774
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.833272362568522
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.912238541755087
+          ],
+          "blue_ball_goal_distance": 0.9531518235610584,
+          "red_ball_goal_distance": 2.063119946312575,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1950,
+          "time": 3.9,
+          "blue_position": [
+            -0.09900449844229817,
+            -0.4943993299851889,
+            0.07514858555621153
+          ],
+          "red_position": [
+            1.2578943318689435,
+            0.12016587622843984,
+            0.07574566024707508
+          ],
+          "ball_position": [
+            0.6609414725912671,
+            -0.7090997250604439,
+            0.047968748763628076
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.827141342625158
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.9141995160183
+          ],
+          "blue_ball_goal_distance": 0.9413054129443144,
+          "red_ball_goal_distance": 2.066416274642056,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2000,
+          "time": 4.0,
+          "blue_position": [
+            -0.07261395443885077,
+            -0.507333617209531,
+            0.07514930818407227
+          ],
+          "red_position": [
+            1.254888851245756,
+            0.12148518474853169,
+            0.07558325992407487
+          ],
+          "ball_position": [
+            0.6679834431164385,
+            -0.699522467713338,
+            0.04795983197509136
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.819238762197674
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914281111419783
+          ],
+          "blue_ball_goal_distance": 0.9294600307357856,
+          "red_ball_goal_distance": 2.0697756345777027,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2050,
+          "time": 4.1,
+          "blue_position": [
+            -0.04576000143085452,
+            -0.5192262953213931,
+            0.07514987686229113
+          ],
+          "red_position": [
+            1.250818655559935,
+            0.12288897346146918,
+            0.07556530952956682
+          ],
+          "ball_position": [
+            0.6750253973987334,
+            -0.6899452324569533,
+            0.047976357407620226
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.80963316653083
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914822840217482
+          ],
+          "blue_ball_goal_distance": 0.9176157657661729,
+          "red_ball_goal_distance": 2.073197706024236,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2100,
+          "time": 4.2,
+          "blue_position": [
+            -0.018488563159315657,
+            -0.5300671150839699,
+            0.07515030291553472
+          ],
+          "red_position": [
+            1.246874420794783,
+            0.11856418842788857,
+            0.0757988515547937
+          ],
+          "ball_position": [
+            0.6820673667574677,
+            -0.6803679766962308,
+            0.04796921305515423
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.798393695003544
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914958715527746
+          ],
+          "blue_ball_goal_distance": 0.9057726081142394,
+          "red_ball_goal_distance": 2.076682194128005,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2150,
+          "time": 4.3,
+          "blue_position": [
+            0.009154113987073756,
+            -0.5398493781152401,
+            0.07515059403577473
+          ],
+          "red_position": [
+            1.238365767610362,
+            0.11226522479301147,
+            0.07588133532111352
+          ],
+          "ball_position": [
+            0.6891093212236403,
+            -0.6707907411897673,
+            0.047989077520035825
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.785556198399625
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914969548983585
+          ],
+          "blue_ball_goal_distance": 0.8939306532000704,
+          "red_ball_goal_distance": 2.080228770447073,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2200,
+          "time": 4.4,
+          "blue_position": [
+            0.03712201944121738,
+            -0.5485698667854263,
+            0.07515075707847481
+          ],
+          "red_position": [
+            1.2131839414177221,
+            0.07993722425436448,
+            0.07861301827523946
+          ],
+          "ball_position": [
+            0.6961512883789507,
+            -0.6612134884257578,
+            0.047986014870128456
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.771244494137242
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91499172310573
+          ],
+          "blue_ball_goal_distance": 0.8820899020721862,
+          "red_ball_goal_distance": 2.0838371317926807,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2250,
+          "time": 4.5,
+          "blue_position": [
+            0.06536947259009718,
+            -0.5562286007715144,
+            0.07515079827299599
+          ],
+          "red_position": [
+            1.1830775488844647,
+            0.07423216133767534,
+            0.07992778261737515
+          ],
+          "ball_position": [
+            0.7031932459954741,
+            -0.6516362486347392,
+            0.04799948022612302
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.755477054369287
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914967013907784
+          ],
+          "blue_ball_goal_distance": 0.8702504421142189,
+          "red_ball_goal_distance": 2.087506946454747,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2300,
+          "time": 4.6000000000000005,
+          "blue_position": [
+            0.09385167720967182,
+            -0.5628287781191218,
+            0.07515072350464667
+          ],
+          "red_position": [
+            1.1691941601808085,
+            0.09197667279843479,
+            0.07707699018243272
+          ],
+          "ball_position": [
+            0.7102352110134545,
+            -0.6420589987775516,
+            0.048000155099635865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.738401638611112
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914971019620864
+          ],
+          "blue_ball_goal_distance": 0.8584122976053609,
+          "red_ball_goal_distance": 2.091237899682626,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2350,
+          "time": 4.7,
+          "blue_position": [
+            0.12252457990766474,
+            -0.5683764875804485,
+            0.07515053810639602
+          ],
+          "red_position": [
+            1.1752301807173704,
+            0.11809047405787343,
+            0.07584002397239896
+          ],
+          "ball_position": [
+            0.7172771724793052,
+            -0.6324817537513509,
+            0.048004099590723395
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.719982392858551
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914979141670905
+          ],
+          "blue_ball_goal_distance": 0.8465755426666128,
+          "red_ball_goal_distance": 2.0950296591063604,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2400,
+          "time": 4.8,
+          "blue_position": [
+            0.15134580765609965,
+            -0.5728806906469313,
+            0.07515024948863956
+          ],
+          "red_position": [
+            1.1805558338869964,
+            0.15576618171029566,
+            0.07565378567922165
+          ],
+          "ball_position": [
+            0.7243191321405259,
+            -0.6229045111794913,
+            0.04797505532914328
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.70049592652645
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914729027322196
+          ],
+          "blue_ball_goal_distance": 0.8347402332179871,
+          "red_ball_goal_distance": 2.098881896037105,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2450,
+          "time": 4.9,
+          "blue_position": [
+            0.18027410380597447,
+            -0.5763528144744747,
+            0.0751498642371611
+          ],
+          "red_position": [
+            1.181682355101145,
+            0.18838981605045874,
+            0.07615430825266346
+          ],
+          "ball_position": [
+            0.7313610974557021,
+            -0.6133272609181099,
+            0.047969478955323774
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.679908135455968
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.910676471263294
+          ],
+          "blue_ball_goal_distance": 0.8229064189628872,
+          "red_ball_goal_distance": 2.1027942822215198,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2500,
+          "time": 5.0,
+          "blue_position": [
+            0.2092699672543828,
+            -0.5788066334855377,
+            0.07514938868176434
+          ],
+          "red_position": [
+            1.1735379365649001,
+            0.19543643288106363,
+            0.07564381193461915
+          ],
+          "ball_position": [
+            0.7384030514255261,
+            -0.6037500260866927,
+            0.047968748763628076
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.658363472289487
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912685998964477
+          ],
+          "blue_ball_goal_distance": 0.8110741943280303,
+          "red_ball_goal_distance": 2.106766473058549,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2550,
+          "time": 5.1000000000000005,
+          "blue_position": [
+            0.23829556856466982,
+            -0.5802580140779059,
+            0.07514882963072024
+          ],
+          "red_position": [
+            1.1703982302662552,
+            0.2023829625071246,
+            0.07609924312881468
+          ],
+          "ball_position": [
+            0.7454450178048402,
+            -0.5941727743780574,
+            0.04795983197509136
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.635921290531048
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914017243818705
+          ],
+          "blue_ball_goal_distance": 0.7992435891527598,
+          "red_ball_goal_distance": 2.110798144295794,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2600,
+          "time": 5.2,
+          "blue_position": [
+            0.26731495927685284,
+            -0.580724707864618,
+            0.0751481934033711
+          ],
+          "red_position": [
+            1.1692807045647775,
+            0.20591783532802185,
+            0.07566062949346641
+          ],
+          "ball_position": [
+            0.752486967941287,
+            -0.5845955447601309,
+            0.047976357407620226
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.61269365647939
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91463312801247
+          ],
+          "blue_ball_goal_distance": 0.7874147255069408,
+          "red_ball_goal_distance": 2.114888939354632,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2650,
+          "time": 5.3,
+          "blue_position": [
+            0.29629414162125,
+            -0.580226120013871,
+            0.0751474871603904
+          ],
+          "red_position": [
+            1.155295394367598,
+            0.18189056857176475,
+            0.07610176489347958
+          ],
+          "ball_position": [
+            0.7595289331541647,
+            -0.5750182946378783,
+            0.04796921305515423
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.588777141208539
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914866339850505
+          ],
+          "blue_ball_goal_distance": 0.7755876292153555,
+          "red_ball_goal_distance": 2.1190385339443973,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2700,
+          "time": 5.4,
+          "blue_position": [
+            0.3252010382647243,
+            -0.578783088361147,
+            0.07514671700474806
+          ],
+          "red_position": [
+            1.1692336399679097,
+            0.17307855330564365,
+            0.11668035738629921
+          ],
+          "ball_position": [
+            0.7665708834744893,
+            -0.5654410647698728,
+            0.047989077520035825
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.56423372492025
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914805424597866
+          ],
+          "blue_ball_goal_distance": 0.7637624338917527,
+          "red_ball_goal_distance": 2.1232465657133743,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2750,
+          "time": 5.5,
+          "blue_position": [
+            0.354005672809898,
+            -0.5764176752523655,
+            0.07514588901641336
+          ],
+          "red_position": [
+            1.1736221326967067,
+            0.16959751457505728,
+            0.12105325392238886
+          ],
+          "ball_position": [
+            0.7736128464839437,
+            -0.555863817644331,
+            0.047986014870128456
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.539190679422873
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91490926950234
+          ],
+          "blue_ball_goal_distance": 0.7519391817243095,
+          "red_ball_goal_distance": 2.127512704312248,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2800,
+          "time": 5.6000000000000005,
+          "blue_position": [
+            0.3826791140332341,
+            -0.5731532890953898,
+            0.07514529099673059
+          ],
+          "red_position": [
+            1.1811807515924266,
+            0.1729305909877133,
+            0.10631176212794533
+          ],
+          "ball_position": [
+            0.7806547999546164,
+            -0.5462865834917731,
+            0.04799948022612302
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.51367861151116
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91495441801557
+          ],
+          "blue_ball_goal_distance": 0.7401180041800619,
+          "red_ball_goal_distance": 2.1318365875177,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2850,
+          "time": 5.7,
+          "blue_position": [
+            0.4111938013654144,
+            -0.5690136730992947,
+            0.0751448549978034
+          ],
+          "red_position": [
+            1.2005402401436662,
+            0.16834967046119143,
+            0.07574277749554563
+          ],
+          "ball_position": [
+            0.7876967608267429,
+            -0.5367093392730522,
+            0.048000155099635865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.487823448125095
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91497577549149
+          ],
+          "blue_ball_goal_distance": 0.7282989730621604,
+          "red_ball_goal_distance": 2.1362178750296796,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2900,
+          "time": 5.8,
+          "blue_position": [
+            0.4395232093385041,
+            -0.56402249271462,
+            0.07514476897859462
+          ],
+          "red_position": [
+            1.20873159044359,
+            0.15466919145850216,
+            0.076205318968677
+          ],
+          "ball_position": [
+            0.7947387181467411,
+            -0.5271320998853151,
+            0.048004099590723395
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.461586192827376
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.90866515845496
+          ],
+          "blue_ball_goal_distance": 0.7164822135931707,
+          "red_ball_goal_distance": 2.1406562076397706,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2950,
+          "time": 5.9,
+          "blue_position": [
+            0.4676450527719261,
+            -0.5582044556072941,
+            0.07514466900955272
+          ],
+          "red_position": [
+            1.2091915059235774,
+            0.15952676068655922,
+            0.0882065455561792
+          ],
+          "ball_position": [
+            0.8017806736621107,
+            -0.517554862951918,
+            0.04797505532914328
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.435179761327479
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.910207560376335
+          ],
+          "blue_ball_goal_distance": 0.7046678368197624,
+          "red_ball_goal_distance": 2.1451512322906865,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3000,
+          "time": 6.0,
+          "blue_position": [
+            0.49553886839299677,
+            -0.5515844443707543,
+            0.0751445615353257
+          ],
+          "red_position": [
+            1.2106120113168286,
+            0.17141830090560176,
+            0.0760211449234235
+          ],
+          "ball_position": [
+            0.8088226348314326,
+            -0.5079776183290027,
+            0.047969478955323774
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.408578254855058
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.911281762658405
+          ],
+          "blue_ball_goal_distance": 0.6928559519628879,
+          "red_ball_goal_distance": 2.149702598153367,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3050,
+          "time": 6.1000000000000005,
+          "blue_position": [
+            0.5231861695415025,
+            -0.5441875957808703,
+            0.07514444684623159
+          ],
+          "red_position": [
+            1.204895724558387,
+            0.17547359841382804,
+            0.07695605781344397
+          ],
+          "ball_position": [
+            0.8158645846554089,
+            -0.4984003891360429,
+            0.047968748763628076
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.381882906852283
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.90156516833961
+          ],
+          "blue_ball_goal_distance": 0.6810467176839303,
+          "red_ball_goal_distance": 2.1543099371037004,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3100,
+          "time": 6.2,
+          "blue_position": [
+            0.550570203956092,
+            -0.5360391790999655,
+            0.07514432610866424
+          ],
+          "red_position": [
+            1.2024005177624215,
+            0.17652863632801005,
+            0.07651845966328882
+          ],
+          "ball_position": [
+            0.8229065468888679,
+            -0.4888231430658757,
+            0.04795983197509136
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.355130377945788
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.88870383648893
+          ],
+          "blue_ball_goal_distance": 0.6692402334542211,
+          "red_ball_goal_distance": 2.1589729063017127,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3150,
+          "time": 6.3,
+          "blue_position": [
+            0.5776759815284351,
+            -0.527164459658388,
+            0.07514420013502512
+          ],
+          "red_position": [
+            1.1996540434307068,
+            0.17938937253792575,
+            0.07724019664129002
+          ],
+          "ball_position": [
+            0.8299484928794688,
+            -0.47924591908640357,
+            0.047976357407620226
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.328389275927481
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.901074236807908
+          ],
+          "blue_ball_goal_distance": 0.6574366965894384,
+          "red_ball_goal_distance": 2.163691127117111,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3200,
+          "time": 6.4,
+          "blue_position": [
+            0.6044901748596276,
+            -0.5175886004546306,
+            0.0751440696539141
+          ],
+          "red_position": [
+            1.1980084844999304,
+            0.18211957311291413,
+            0.07625957073249207
+          ],
+          "ball_position": [
+            0.836990453946492,
+            -0.4696686746026178,
+            0.04796921305515423
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.301717129376776
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.908200632593307
+          ],
+          "blue_ball_goal_distance": 0.6456362147506248,
+          "red_ball_goal_distance": 2.168464259793911,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3250,
+          "time": 6.5,
+          "blue_position": [
+            0.6310009971285828,
+            -0.5073365890972483,
+            0.07514393531084602
+          ],
+          "red_position": [
+            1.195940771347933,
+            0.18490319444456102,
+            0.07585066931344639
+          ],
+          "ball_position": [
+            0.8440324001209709,
+            -0.46009145037306715,
+            0.047989077520035825
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.275143743003621
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912091668265077
+          ],
+          "blue_ball_goal_distance": 0.6338390101994936,
+          "red_ball_goal_distance": 2.173291922285187,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3300,
+          "time": 6.6000000000000005,
+          "blue_position": [
+            0.6571982295149418,
+            -0.49643312345136537,
+            0.07514379753097766
+          ],
+          "red_position": [
+            1.192690958605492,
+            0.1875149155701831,
+            0.07572149016719047
+          ],
+          "ball_position": [
+            0.851074358984572,
+            -0.45051420888599053,
+            0.047986014870128456
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.248741597252408
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913663512015972
+          ],
+          "blue_ball_goal_distance": 0.6220452217714286,
+          "red_ball_goal_distance": 2.178173770829516,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3350,
+          "time": 6.7,
+          "blue_position": [
+            0.6830730038302071,
+            -0.48490258893452903,
+            0.0751436573872271
+          ],
+          "red_position": [
+            1.1896722392428276,
+            0.19023231362805074,
+            0.07557979470023934
+          ],
+          "ball_position": [
+            0.8581163083093976,
+            -0.4409369803718898,
+            0.04799948022612302
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.222518721987548
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914515243808914
+          ],
+          "blue_ball_goal_distance": 0.6102550859877955,
+          "red_ball_goal_distance": 2.1831094266019027,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3400,
+          "time": 6.8,
+          "blue_position": [
+            0.7085040522377649,
+            -0.4728306878250916,
+            0.07515150318811499
+          ],
+          "red_position": [
+            1.1625967022979582,
+            0.15659202130239297,
+            0.07991384629870811
+          ],
+          "ball_position": [
+            0.8690065870586221,
+            -0.4289809329776126,
+            0.04779385410225124
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.196545191719867
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91489323949822
+          ],
+          "blue_ball_goal_distance": 0.5940877261310361,
+          "red_ball_goal_distance": 2.19140456148099,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3450,
+          "time": 6.9,
+          "blue_position": [
+            0.7337609797332548,
+            -0.4600751370379695,
+            0.07514223028362281
+          ],
+          "red_position": [
+            1.1627397390415073,
+            0.15271440699689792,
+            0.08761680122861834
+          ],
+          "ball_position": [
+            0.8927193749044248,
+            -0.4112435131431564,
+            0.04799567722234997
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.251970075391206
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914942243442326
+          ],
+          "blue_ball_goal_distance": 0.5648960166939974,
+          "red_ball_goal_distance": 2.2112961604424224,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3500,
+          "time": 7.0,
+          "blue_position": [
+            0.7583697795136806,
+            -0.44694809026033083,
+            0.0751440711066563
+          ],
+          "red_position": [
+            1.1651340585103036,
+            0.1512623104986143,
+            0.08039631769953276
+          ],
+          "ball_position": [
+            0.9164746774085111,
+            -0.3939104269232188,
+            0.047995677088523064
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.021248878798886
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91495360458886
+          ],
+          "blue_ball_goal_distance": 0.5360187353106967,
+          "red_ball_goal_distance": 2.2315166217027502,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3550,
+          "time": 7.1000000000000005,
+          "blue_position": [
+            0.7826486897692835,
+            -0.4333350447089175,
+            0.07514328847738176
+          ],
+          "red_position": [
+            1.1811902702543726,
+            0.1755355875008252,
+            0.0757862141874343
+          ],
+          "ball_position": [
+            0.9402299799070871,
+            -0.37657734070768323,
+            0.04799567708847365
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.960889615689261
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914960713654814
+          ],
+          "blue_ball_goal_distance": 0.5072022871482432,
+          "red_ball_goal_distance": 2.2519395323171305,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3600,
+          "time": 7.2,
+          "blue_position": [
+            0.8065790333498327,
+            -0.41931382482337876,
+            0.07514309976854736
+          ],
+          "red_position": [
+            1.18436410071874,
+            0.19109781177860788,
+            0.07563354033104493
+          ],
+          "ball_position": [
+            0.9639852824056637,
+            -0.35924425449214664,
+            0.047995677088566426
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.904538541468629
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914969184026177
+          ],
+          "blue_ball_goal_distance": 0.4784576638761745,
+          "red_ball_goal_distance": 2.2725594342148336,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3650,
+          "time": 7.3,
+          "blue_position": [
+            0.8301816891650216,
+            -0.40492369966697955,
+            0.07514307225815309
+          ],
+          "red_position": [
+            1.1791813731937633,
+            0.19611005148405897,
+            0.07604740002099639
+          ],
+          "ball_position": [
+            0.9877405849042397,
+            -0.34191116827660994,
+            0.04799567708862174
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.852291950935051
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.8721951675266
+          ],
+          "blue_ball_goal_distance": 0.4497986357298032,
+          "red_ball_goal_distance": 2.29337101390379,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3700,
+          "time": 7.4,
+          "blue_position": [
+            0.8534757009494874,
+            -0.3901992014239555,
+            0.07514307150933049
+          ],
+          "red_position": [
+            1.1761772050365884,
+            0.20019952590369305,
+            0.07587496409289989
+          ],
+          "ball_position": [
+            1.011495887402815,
+            -0.3245780820610726,
+            0.047995677088457166
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.803905595387313
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.900607245914927
+          ],
+          "blue_ball_goal_distance": 0.4212426733321853,
+          "red_ball_goal_distance": 2.314369100497684,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3750,
+          "time": 7.5,
+          "blue_position": [
+            0.8764806762783048,
+            -0.3751719568142807,
+            0.07514307019360988
+          ],
+          "red_position": [
+            1.1741621339427815,
+            0.20414405426102342,
+            0.075635615893892
+          ],
+          "ball_position": [
+            1.0352511899013899,
+            -0.30724499584553533,
+            0.04799567708849523
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.759194644426259
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91033913606354
+          ],
+          "blue_ball_goal_distance": 0.3928122547945883,
+          "red_ball_goal_distance": 2.335548663550371,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3800,
+          "time": 7.6000000000000005,
+          "blue_position": [
+            0.8992158606689064,
+            -0.3598706101178266,
+            0.07514306856072184
+          ],
+          "red_position": [
+            1.1716860094895607,
+            0.2077969323502624,
+            0.07562003988662958
+          ],
+          "ball_position": [
+            1.0590064923999647,
+            -0.28991190962999813,
+            0.047995677088520435
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.717938028774249
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.908696522780694
+          ],
+          "blue_ball_goal_distance": 0.36453675500102745,
+          "red_ball_goal_distance": 2.3569048107283628,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3850,
+          "time": 7.7,
+          "blue_position": [
+            0.9216997958916819,
+            -0.3443210815796517,
+            0.07514306669437384
+          ],
+          "red_position": [
+            1.169621955679684,
+            0.2117703789479991,
+            0.07568108078569549
+          ],
+          "ball_position": [
+            1.0827617948985389,
+            -0.2725788234144609,
+            0.04799567708856892
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.679909670870902
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.911754618774005
+          ],
+          "blue_ball_goal_distance": 0.3364552340589427,
+          "red_ball_goal_distance": 2.378432785345463,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3900,
+          "time": 7.8,
+          "blue_position": [
+            0.9439501996755971,
+            -0.32854677632089246,
+            0.07514306465679389
+          ],
+          "red_position": [
+            1.167719926095438,
+            0.21517499967143827,
+            0.07561742509070302
+          ],
+          "ball_position": [
+            1.1065170973971137,
+            -0.25524573719892435,
+            0.047995677088519324
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.644886916511826
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91429434591857
+          ],
+          "blue_ball_goal_distance": 0.3086206471604661,
+          "red_ball_goal_distance": 2.4001279637817166,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 3950,
+          "time": 7.9,
+          "blue_position": [
+            0.9659838945657175,
+            -0.31256880643029955,
+            0.0751430624972407
+          ],
+          "red_position": [
+            1.1662028793777908,
+            0.21831787182873935,
+            0.075977814743919
+          ],
+          "ball_position": [
+            1.130272399895688,
+            -0.23791265098338724,
+            0.047995677088472535
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.612654630038996
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914749233947305
+          ],
+          "blue_ball_goal_distance": 0.28110635661781075,
+          "red_ball_goal_distance": 2.42198585280692,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 4000,
+          "time": 8.0,
+          "blue_position": [
+            0.9878167730072127,
+            -0.29640620891564123,
+            0.07514306026356377
+          ],
+          "red_position": [
+            1.164626323564674,
+            0.2211931093729656,
+            0.07571280661986513
+          ],
+          "ball_position": [
+            1.1540277023942622,
+            -0.2205795647678506,
+            0.04799567708839289
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.583007533335319
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91494620982111
+          ],
+          "blue_ball_goal_distance": 0.25401646434285113,
+          "red_ball_goal_distance": 2.4440020868272323,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 4050,
+          "time": 8.1,
+          "blue_position": [
+            1.0094637881336783,
+            -0.28007615137200004,
+            0.07514305799986859
+          ],
+          "red_position": [
+            1.1408823786566011,
+            0.19979643724483023,
+            0.07654289455146178
+          ],
+          "ball_position": [
+            1.1777830048928368,
+            -0.20324647855231398,
+            0.047995677088525174
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.555751454452949
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91072878653287
+          ],
+          "blue_ball_goal_distance": 0.22750262665001048,
+          "red_ball_goal_distance": 2.4661724250716897,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 4100,
+          "time": 8.2,
+          "blue_position": [
+            1.0309389621574183,
+            -0.26359412082496875,
+            0.0751430557387442
+          ],
+          "red_position": [
+            1.1618855254438392,
+            0.18361021258720236,
+            0.12199859302012968
+          ],
+          "ball_position": [
+            1.2015383073914119,
+            -0.18591339233677698,
+            0.04799567708849535
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.530703838698166
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.90674923700213
+          ],
+          "blue_ball_goal_distance": 0.2017920381411837,
+          "red_ball_goal_distance": 2.4884927487339,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 4150,
+          "time": 8.3,
+          "blue_position": [
+            1.052255406773177,
+            -0.24697409443878776,
+            0.07514305350095746
+          ],
+          "red_position": [
+            1.1697266928464007,
+            0.17291317596418296,
+            0.13198171289227087
+          ],
+          "ball_position": [
+            1.2252936098899858,
+            -0.16858030612123992,
+            0.04799567708856111
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.507693787194082
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.913486186307225
+          ],
+          "blue_ball_goal_distance": 0.1772346149339909,
+          "red_ball_goal_distance": 2.5109590580826935,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 4200,
+          "time": 8.4,
+          "blue_position": [
+            1.073425352392241,
+            -0.2302286934351099,
+            0.07514305130307056
+          ],
+          "red_position": [
+            1.1707173746166384,
+            0.1716463881593749,
+            0.13181495200335044
+          ],
+          "ball_position": [
+            1.249048912388558,
+            -0.1512472199057045,
+            0.047995677088587936
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.486561851475898
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914692728814742
+          ],
+          "blue_ball_goal_distance": 0.1543816418928614,
+          "red_ball_goal_distance": 2.533567469554137,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 4250,
+          "time": 8.5,
+          "blue_position": [
+            1.0944601841078434,
+            -0.21336932219551288,
+            0.07514304916279081
+          ],
+          "red_position": [
+            1.170434713088782,
+            0.17189666958247518,
+            0.13204279420346654
+          ],
+          "ball_position": [
+            1.2728042148871326,
+            -0.1339141336901689,
+            0.047995677088456146
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.467159711997311
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914937108900467
+          ],
+          "blue_ball_goal_distance": 0.13410732465223144,
+          "red_ball_goal_distance": 2.556314212836031,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 4300,
+          "time": 8.6,
+          "blue_position": [
+            1.1153704820181611,
+            -0.19640629343970026,
+            0.07514304709644651
+          ],
+          "red_position": [
+            1.170412848411351,
+            0.17189454926788714,
+            0.1319751013557241
+          ],
+          "ball_position": [
+            1.2965595173857074,
+            -0.11658104747463141,
+            0.04799567708842183
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.4493497509417494
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914987022434538
+          ],
+          "blue_ball_goal_distance": 0.1177512558163598,
+          "red_ball_goal_distance": 2.579195627954799,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 4350,
+          "time": 8.700000000000001,
+          "blue_position": [
+            1.1361660633600297,
+            -0.17934893964248513,
+            0.07514304511391574
+          ],
+          "red_position": [
+            1.1704161177490469,
+            0.17190400307395298,
+            0.13188301485263737
+          ],
+          "ball_position": [
+            1.3203148198842813,
+            -0.09924796125909352,
+            0.04799567708837946
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.433004504025021
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91499640540504
+          ],
+          "blue_ball_goal_distance": 0.10712349189784924,
+          "red_ball_goal_distance": 2.602208162373623,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 4367,
+          "time": 8.734,
+          "blue_position": [
+            1.1432084638650166,
+            -0.17353342059193422,
+            0.07514279091025097
+          ],
+          "red_position": [
+            1.170421476838205,
+            0.17190873105519602,
+            0.13185433676881947
+          ],
+          "ball_position": [
+            1.3283916227337982,
+            -0.0933547119458108,
+            0.04799567708847798
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.418006042045469
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91499817991575
+          ],
+          "blue_ball_goal_distance": 0.10515156391274244,
+          "red_ball_goal_distance": 2.6100616773920002,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": "blue"
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "context": {
+        "cycle": 71,
+        "total_cycles": 100,
+        "active_role": "red",
+        "active_individual_index": 0,
+        "population_size": 256,
+        "opponent_champion_cycle": 71,
+        "scheduled_physics_steps_before": 658944000,
+        "total_planned_physics_steps": 921600000
+      },
+      "trial_index": 2,
+      "planned_seconds": 12.0,
+      "elapsed_seconds": 4.88,
+      "simulation_steps": 2440,
+      "termination_reason": "goal",
+      "scoring_player": "red",
+      "goal_side": "left",
+      "first_goal_step": 2440,
+      "ball_initial_position": [
+        0.0,
+        0.0,
+        0.55
+      ],
+      "ball_final_position": [
+        -1.3955918061469255,
+        0.22796566412196165,
+        0.047970740248917225
+      ],
+      "ball_path_length": 2.846501537966693,
+      "maximum_ball_speed": 3.15994403065834,
+      "blue": {
+        "role": "blue",
+        "initial_position": [
+          -0.9212802380071229,
+          -1.1394742419159038e-09,
+          0.07514309926737531
+        ],
+        "final_position": [
+          -0.4344863104381501,
+          0.7657020539513518,
+          0.07558584078117095
+        ],
+        "path_length": 1.1447794400551143,
+        "maximum_speed": 0.5350887360021924,
+        "maximum_tilt_degrees": 4.294703399119175,
+        "initial_target_goal_distance": 2.201280238007123,
+        "final_target_goal_distance": 1.8777015055927126,
+        "minimum_target_goal_distance": 1.7405653877645457,
+        "initial_ball_target_distance": 1.28,
+        "final_ball_target_distance": 2.685285805484983,
+        "minimum_ball_target_distance": 1.141976494236328,
+        "minimum_ball_distance": 0.18297027508366445,
+        "ball_contact_events": 1,
+        "ball_contact_seconds": 0.008,
+        "ball_proximity_seconds": 0.7020000000000005,
+        "opponent_contact_events": 22,
+        "mean_control_effort": 0.45407009649522084,
+        "maximum_control_effort": 0.5468320002185616,
+        "invalid_state": false,
+        "out_of_bounds": false
+      },
+      "red": {
+        "role": "red",
+        "initial_position": [
+          0.9212802380071229,
+          1.139474241938919e-09,
+          0.07514309926737531
+        ],
+        "final_position": [
+          -0.30491527755468334,
+          0.10931750781946728,
+          0.08014471538394391
+        ],
+        "path_length": 2.1559854663759346,
+        "maximum_speed": 0.8019589133483492,
+        "maximum_tilt_degrees": 31.230411852410587,
+        "initial_target_goal_distance": 2.201280238007123,
+        "final_target_goal_distance": 0.9811934230630165,
+        "minimum_target_goal_distance": 0.9811934230630165,
+        "initial_ball_target_distance": 1.28,
+        "final_ball_target_distance": 0.25559696724897857,
+        "minimum_ball_target_distance": 0.25559696724897857,
+        "minimum_ball_distance": 0.16277371705876448,
+        "ball_contact_events": 8,
+        "ball_contact_seconds": 0.030000000000000013,
+        "ball_proximity_seconds": 1.2140000000000009,
+        "opponent_contact_events": 22,
+        "mean_control_effort": 0.9478977268833606,
+        "maximum_control_effort": 0.9696947282951428,
+        "invalid_state": false,
+        "out_of_bounds": false
+      },
+      "trace": [
+        {
+          "step": 50,
+          "time": 0.1,
+          "blue_position": [
+            -0.9078045371300433,
+            0.003360409155891007,
+            0.07518029714918605
+          ],
+          "red_position": [
+            0.9017069779017252,
+            0.01772000435741335,
+            0.08334311030319755
+          ],
+          "ball_position": [
+            0.022662411475045986,
+            0.027228042508747538,
+            0.5019310000000001
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.355910606985965
+          ],
+          "red_controls": [
+            18.35169039298259,
+            4.1544244683459155
+          ],
+          "blue_ball_goal_distance": 1.2576323698985348,
+          "red_ball_goal_distance": 1.3029469385085641,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 100,
+          "time": 0.2,
+          "blue_position": [
+            -0.8793415125405939,
+            0.0043791395847285605,
+            0.07547356500171688
+          ],
+          "red_position": [
+            0.8683246685824334,
+            0.027385537960048202,
+            0.07558208702685022
+          ],
+          "ball_position": [
+            0.045787321143460256,
+            0.05501175935440815,
+            0.35576200000000013
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.330490807163734
+          ],
+          "red_controls": [
+            18.35169039298259,
+            12.188354399106665
+          ],
+          "blue_ball_goal_distance": 1.23543807223086,
+          "red_ball_goal_distance": 1.3269281497398493,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 150,
+          "time": 0.3,
+          "blue_position": [
+            -0.8482541992179427,
+            0.007297212374850901,
+            0.07519977302434737
+          ],
+          "red_position": [
+            0.8188241112190935,
+            0.040529672096344435,
+            0.07557437821667173
+          ],
+          "ball_position": [
+            0.06891223081187453,
+            0.08279547620006873,
+            0.11149299999999983
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.14680741065888
+          ],
+          "red_controls": [
+            18.35169039298259,
+            18.83505501870927
+          ],
+          "blue_ball_goal_distance": 1.2139146080166703,
+          "red_ball_goal_distance": 1.3514508120213122,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 200,
+          "time": 0.4,
+          "blue_position": [
+            -0.817188556985545,
+            0.011609962007717481,
+            0.07517534583917239
+          ],
+          "red_position": [
+            0.761382541113122,
+            0.06030967068044662,
+            0.07556156114790819
+          ],
+          "ball_position": [
+            0.08387105334911732,
+            0.1022791445338046,
+            0.11761875265118985
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.016796739412406
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.81091448161743
+          ],
+          "blue_ball_goal_distance": 1.2004938485568,
+          "red_ball_goal_distance": 1.367700725147939,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 250,
+          "time": 0.5,
+          "blue_position": [
+            -0.7882785930334173,
+            0.01729972998276612,
+            0.07516522798723033
+          ],
+          "red_position": [
+            0.7025781946818355,
+            0.08549658037174794,
+            0.0755383605640364
+          ],
+          "ball_position": [
+            0.09634450324289962,
+            0.1192365643091643,
+            0.13211898843773603
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.046531452130719
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.89533840435176
+          ],
+          "blue_ball_goal_distance": 1.1896460369671105,
+          "red_ball_goal_distance": 1.3814997466069971,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 300,
+          "time": 0.6,
+          "blue_position": [
+            -0.7595589343927867,
+            0.024430217934532775,
+            0.07515660464273519
+          ],
+          "red_position": [
+            0.6429166901141024,
+            0.11447781772210433,
+            0.07548226091370806
+          ],
+          "ball_position": [
+            0.10881795313668191,
+            0.136193984084524,
+            0.04851922422428223
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.973424417869555
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.909614426469318
+          ],
+          "blue_ball_goal_distance": 1.179074292907689,
+          "red_ball_goal_distance": 1.3954798845757608,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 350,
+          "time": 0.7000000000000001,
+          "blue_position": [
+            -0.7312718809713583,
+            0.03277730758732144,
+            0.07515286152200024
+          ],
+          "red_position": [
+            0.5816413237857769,
+            0.1452337655132621,
+            0.07557078743710824
+          ],
+          "ball_position": [
+            0.11927071909932893,
+            0.15112234598593877,
+            0.06823077054977975
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.899944423459594
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.908749625263468
+          ],
+          "blue_ball_goal_distance": 1.1705257053975717,
+          "red_ball_goal_distance": 1.4074077265615133,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 400,
+          "time": 0.8,
+          "blue_position": [
+            -0.7037025734219899,
+            0.04214808904435432,
+            0.07514826395754359
+          ],
+          "red_position": [
+            0.5189690977259068,
+            0.17549109655414136,
+            0.07552691719301914
+          ],
+          "ball_position": [
+            0.1294481939899876,
+            0.16578158114920158,
+            0.048488227416457544
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.705136356021455
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.910632360407035
+          ],
+          "blue_ball_goal_distance": 1.1624340802648685,
+          "red_ball_goal_distance": 1.4191644528348246,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 450,
+          "time": 0.9,
+          "blue_position": [
+            -0.676577058014333,
+            0.05251201228034775,
+            0.07514568689802265
+          ],
+          "red_position": [
+            0.4554038889965836,
+            0.20397230234879246,
+            0.07543664142483963
+          ],
+          "ball_position": [
+            0.13937110142199127,
+            0.18020317067887026,
+            0.04796915563704801
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.629610842624675
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91106955444365
+          ],
+          "blue_ball_goal_distance": 1.1547759380044251,
+          "red_ball_goal_distance": 1.430764657892623,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 500,
+          "time": 1.0,
+          "blue_position": [
+            -0.6499027506297601,
+            0.06377940710841702,
+            0.07514488649264042
+          ],
+          "red_position": [
+            0.3908820600254377,
+            0.23064865696388692,
+            0.0753724960787703
+          ],
+          "ball_position": [
+            0.14928892646378664,
+            0.19462356876039627,
+            0.04795983197760871
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.576463668549703
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.9120290829794
+          ],
+          "blue_ball_goal_distance": 1.14733860099556,
+          "red_ball_goal_distance": 1.4424788278616212,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 550,
+          "time": 1.1,
+          "blue_position": [
+            -0.6236957469711534,
+            0.07588661204834236,
+            0.07514450986322954
+          ],
+          "red_position": [
+            0.32667568557852145,
+            0.2548538746383852,
+            0.07568484225735049
+          ],
+          "ball_position": [
+            0.14074787909310071,
+            0.21158964861961957,
+            0.05498413478663947
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.526633893375038
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912213878223085
+          ],
+          "blue_ball_goal_distance": 1.1587344710475487,
+          "red_ball_goal_distance": 1.4364173193576155,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 600,
+          "time": 1.2,
+          "blue_position": [
+            -0.5944861057031102,
+            0.09026706575617027,
+            0.07544378596451198
+          ],
+          "red_position": [
+            0.262697374862715,
+            0.2749619575055976,
+            0.07547587426296255
+          ],
+          "ball_position": [
+            0.08436757791605398,
+            0.2351168597935482,
+            0.04777102402393572
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.379787140299754
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913637122896297
+          ],
+          "blue_ball_goal_distance": 1.2185306013791786,
+          "red_ball_goal_distance": 1.3844778168781537,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 650,
+          "time": 1.3,
+          "blue_position": [
+            -0.5657721441846967,
+            0.10699119631064852,
+            0.07521952297630827
+          ],
+          "red_position": [
+            0.19868374379868087,
+            0.29001765957242875,
+            0.07547170831116431
+          ],
+          "ball_position": [
+            0.026303357153448215,
+            0.2578883792613246,
+            0.047974979764181636
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            11.325573559221787
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913977308278064
+          ],
+          "blue_ball_goal_distance": 1.2799459709076582,
+          "red_ball_goal_distance": 1.3315160070642793,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 700,
+          "time": 1.4000000000000001,
+          "blue_position": [
+            -0.5368534410979215,
+            0.12704144359420166,
+            0.07527048777292557
+          ],
+          "red_position": [
+            0.13244032013305354,
+            0.2991824852544961,
+            0.07539335754706722
+          ],
+          "ball_position": [
+            -0.03192701174895471,
+            0.28022813281631914,
+            0.04796947897767711
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.378224657703754
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912677113895697
+          ],
+          "blue_ball_goal_distance": 1.341521632542041,
+          "red_ball_goal_distance": 1.2791458049900388,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 750,
+          "time": 1.5,
+          "blue_position": [
+            -0.5095762737441798,
+            0.15041940052638225,
+            0.07529011225518029
+          ],
+          "red_position": [
+            0.06537475561921013,
+            0.30271807287087116,
+            0.07541194278125053
+          ],
+          "ball_position": [
+            -0.09775038533792348,
+            0.30298561574044663,
+            0.04800024448151267
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            12.633282508710536
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912255412611586
+          ],
+          "blue_ball_goal_distance": 1.4106723246893358,
+          "red_ball_goal_distance": 1.2204566500758007,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 800,
+          "time": 1.6,
+          "blue_position": [
+            -0.4847203349986019,
+            0.1777596917691564,
+            0.07533217715633923
+          ],
+          "red_position": [
+            -0.002910065849445336,
+            0.301128884943992,
+            0.07540083651025392
+          ],
+          "ball_position": [
+            -0.1702170731841509,
+            0.3253325349904043,
+            0.0479692372148989
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.229629388105842
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913688743045313
+          ],
+          "blue_ball_goal_distance": 1.4862606829483473,
+          "red_ball_goal_distance": 1.1564857988644888,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 850,
+          "time": 1.7,
+          "blue_position": [
+            -0.46329470914802473,
+            0.20915745690855828,
+            0.07537174129796831
+          ],
+          "red_position": [
+            -0.07205261315006485,
+            0.29512410858250354,
+            0.07550558437860556
+          ],
+          "ball_position": [
+            -0.24404282011249037,
+            0.3474766166520965,
+            0.04848819615423369
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.811975749989728
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912799215424577
+          ],
+          "blue_ball_goal_distance": 1.563152748984059,
+          "red_ball_goal_distance": 1.0926789453817025,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 900,
+          "time": 1.8,
+          "blue_position": [
+            -0.44659044246355883,
+            0.24420078819423088,
+            0.07548572833146903
+          ],
+          "red_position": [
+            -0.14090951892507447,
+            0.28621382973685106,
+            0.07540222487755102
+          ],
+          "ball_position": [
+            -0.3198064895378061,
+            0.3792555735247455,
+            0.05249525574110484
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            14.620811256546808
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91354022516252
+          ],
+          "blue_ball_goal_distance": 1.6441458554571313,
+          "red_ball_goal_distance": 1.032378984473868,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 950,
+          "time": 1.9000000000000001,
+          "blue_position": [
+            -0.44261537173329574,
+            0.2744197182639763,
+            0.07583908339774584
+          ],
+          "red_position": [
+            -0.20086344042025361,
+            0.28226668134873656,
+            0.07559226191868962
+          ],
+          "ball_position": [
+            -0.3774870032079545,
+            0.4487041158322407,
+            0.048047499147413214
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.693432585610033
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912779044733888
+          ],
+          "blue_ball_goal_distance": 1.7171483772138267,
+          "red_ball_goal_distance": 1.007901330956236,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1000,
+          "time": 2.0,
+          "blue_position": [
+            -0.46428046223894887,
+            0.30383056479625575,
+            0.07909978840595747
+          ],
+          "red_position": [
+            -0.23279339550858294,
+            0.288777715854619,
+            0.07663354225832082
+          ],
+          "ball_position": [
+            -0.4427709385102921,
+            0.5072196630142815,
+            0.04800015467448207
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.582536049180604
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.902557223649083
+          ],
+          "blue_ball_goal_distance": 1.7958873831963835,
+          "red_ball_goal_distance": 0.9788893134319419,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1050,
+          "time": 2.1,
+          "blue_position": [
+            -0.4769098389304257,
+            0.3263010497204004,
+            0.07618535224718276
+          ],
+          "red_position": [
+            -0.24279689489373935,
+            0.3006147661988582,
+            0.07971918720438408
+          ],
+          "ball_position": [
+            -0.5080648285284969,
+            0.5657239532295407,
+            0.048004099590715096
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.751263176614572
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.907809831022945
+          ],
+          "blue_ball_goal_distance": 1.8754251310778316,
+          "red_ball_goal_distance": 0.9570410128162735,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1100,
+          "time": 2.2,
+          "blue_position": [
+            -0.48074191927646165,
+            0.3442612764632635,
+            0.07625568135397702
+          ],
+          "red_position": [
+            -0.24768875466418847,
+            0.30752594097902614,
+            0.07744153355051861
+          ],
+          "ball_position": [
+            -0.5733587018155439,
+            0.6242282284534202,
+            0.047975055329143285
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.907351575970644
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.910692534927733
+          ],
+          "blue_ball_goal_distance": 1.9556582929523998,
+          "red_ball_goal_distance": 0.9428694530516453,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1150,
+          "time": 2.3000000000000003,
+          "blue_position": [
+            -0.4847651013100353,
+            0.36755099669563274,
+            0.07551003838727854
+          ],
+          "red_position": [
+            -0.2532340742237695,
+            0.3156895045334574,
+            0.07620517502279536
+          ],
+          "ball_position": [
+            -0.6386526275267287,
+            0.6827325506501016,
+            0.04796947895532377
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.908203147891015
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.912383474043516
+          ],
+          "blue_ball_goal_distance": 2.0365047608175173,
+          "red_ball_goal_distance": 0.9367231116480274,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1200,
+          "time": 2.4,
+          "blue_position": [
+            -0.4966279121507642,
+            0.3916714735212423,
+            0.07686312597150056
+          ],
+          "red_position": [
+            -0.27274290242353255,
+            0.3246765218329679,
+            0.0767643929574595
+          ],
+          "ball_position": [
+            -0.7039464480424834,
+            0.7412367785901239,
+            0.04796874876362808
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            13.953375045202137
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.913301127113257
+          ],
+          "blue_ball_goal_distance": 2.1178941122339077,
+          "red_ball_goal_distance": 0.93875963731806,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1250,
+          "time": 2.5,
+          "blue_position": [
+            -0.5002738445987499,
+            0.4134592908232175,
+            0.07576467481493948
+          ],
+          "red_position": [
+            -0.27856528807677533,
+            0.3350523724525846,
+            0.07724292938727506
+          ],
+          "ball_position": [
+            -0.7543823516107673,
+            0.7668984522620063,
+            0.049154243421349865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            14.076221101625109
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91392341165468
+          ],
+          "blue_ball_goal_distance": 2.1741308122160485,
+          "red_ball_goal_distance": 0.929734988252076,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1300,
+          "time": 2.6,
+          "blue_position": [
+            -0.5035307285662978,
+            0.43352271430851347,
+            0.07543827698745333
+          ],
+          "red_position": [
+            -0.2738114794207443,
+            0.33766187340171716,
+            0.0767829872961755
+          ],
+          "ball_position": [
+            -0.7843916029562613,
+            0.7422524587503813,
+            0.047988911822646835
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            8.779859904305482
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.903222492998538
+          ],
+          "blue_ball_goal_distance": 2.1937756044949785,
+          "red_ball_goal_distance": 0.8925056838705571,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1350,
+          "time": 2.7,
+          "blue_position": [
+            -0.4973407412863593,
+            0.4546150932701027,
+            0.07548451809534558
+          ],
+          "red_position": [
+            -0.24212656727104376,
+            0.3434083673914611,
+            0.07695626820656837
+          ],
+          "ball_position": [
+            -0.8157138944798819,
+            0.7196384118196235,
+            0.04798601487418178
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.92933386657657
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.907884453087867
+          ],
+          "blue_ball_goal_distance": 2.2158285518700005,
+          "red_ball_goal_distance": 0.8564117184773387,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1400,
+          "time": 2.8000000000000003,
+          "blue_position": [
+            -0.48881682901710416,
+            0.4792730833945851,
+            0.07543172673713487
+          ],
+          "red_position": [
+            -0.2174637343626208,
+            0.34278995073081153,
+            0.08857948019530766
+          ],
+          "ball_position": [
+            -0.8470361441769622,
+            0.6970243956427475,
+            0.0479994802261235
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.755034056421486
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.911114541849095
+          ],
+          "blue_ball_goal_distance": 2.2383310226050877,
+          "red_ball_goal_distance": 0.8205490287425181,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1450,
+          "time": 2.9,
+          "blue_position": [
+            -0.47856909545135934,
+            0.505922580815515,
+            0.0753889231817676
+          ],
+          "red_position": [
+            -0.2047246287110394,
+            0.3220015078906191,
+            0.07545913655930216
+          ],
+          "ball_position": [
+            -0.8783584267953215,
+            0.6744103556973895,
+            0.048000155099635865
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.711569052362318
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91282842485714
+          ],
+          "blue_ball_goal_distance": 2.261269649199373,
+          "red_ball_goal_distance": 0.7849492220508334,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1500,
+          "time": 3.0,
+          "blue_position": [
+            -0.46774501506631616,
+            0.5343548066176681,
+            0.07524073070689014
+          ],
+          "red_position": [
+            -0.25563334671593646,
+            0.30102240956911896,
+            0.13562798742337992
+          ],
+          "ball_position": [
+            -0.9096806936139961,
+            0.6517963271590766,
+            0.048004099590723395
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.756263480376184
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91360129233412
+          ],
+          "blue_ball_goal_distance": 2.284631259543634,
+          "red_ball_goal_distance": 0.7496498120991382,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1550,
+          "time": 3.1,
+          "blue_position": [
+            -0.45750846007441043,
+            0.5638522476078811,
+            0.07516496395918199
+          ],
+          "red_position": [
+            -0.27353843653085685,
+            0.3113251252738864,
+            0.13529682833145154
+          ],
+          "ball_position": [
+            -0.9410029524057767,
+            0.6291823044160154,
+            0.047975055329143285
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            9.871438566712222
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914101300842958
+          ],
+          "blue_ball_goal_distance": 2.3084030165431306,
+          "red_ball_goal_distance": 0.7146952990385816,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1600,
+          "time": 3.2,
+          "blue_position": [
+            -0.44872228106104944,
+            0.5941137793859077,
+            0.07517147504273038
+          ],
+          "red_position": [
+            -0.27684908916559503,
+            0.3338827015416382,
+            0.1149795673606937
+          ],
+          "ball_position": [
+            -0.9723252363460483,
+            0.6065682635162635,
+            0.04796947895532377
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.028152286386707
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914409846953006
+          ],
+          "blue_ball_goal_distance": 2.332572405861481,
+          "red_ball_goal_distance": 0.6801388229579681,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1650,
+          "time": 3.3000000000000003,
+          "blue_position": [
+            -0.4398421393747929,
+            0.6249748385575055,
+            0.07710069331788345
+          ],
+          "red_position": [
+            -0.28087443240210724,
+            0.36807798969463235,
+            0.08195558576929894
+          ],
+          "ball_position": [
+            -1.0036474698228035,
+            0.5839542590501264,
+            0.04796874876362808
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.198770986441382
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914613020997194
+          ],
+          "blue_ball_goal_distance": 2.3571271376595013,
+          "red_ball_goal_distance": 0.6460443464640183,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1700,
+          "time": 3.4,
+          "blue_position": [
+            -0.4314445618391867,
+            0.6476758116080743,
+            0.07856918365315285
+          ],
+          "red_position": [
+            -0.27301446438858235,
+            0.3777859499907821,
+            0.08207114279351842
+          ],
+          "ball_position": [
+            -1.0349697584963,
+            0.5613402147330844,
+            0.047959831975091356
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.344726739265198
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.914733965636877
+          ],
+          "blue_ball_goal_distance": 2.3820553770701896,
+          "red_ball_goal_distance": 0.6124889026977932,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1750,
+          "time": 3.5,
+          "blue_position": [
+            -0.4309009414829909,
+            0.6777904214815568,
+            0.07502582250861546
+          ],
+          "red_position": [
+            -0.2529057336886939,
+            0.3836456333084321,
+            0.07605886783574248
+          ],
+          "ball_position": [
+            -1.0662919749223956,
+            0.5387262225771706,
+            0.04797635740762023
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.385385912155463
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91480592365165
+          ],
+          "blue_ball_goal_distance": 2.407345420681773,
+          "red_ball_goal_distance": 0.5795662713399022,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1800,
+          "time": 3.6,
+          "blue_position": [
+            -0.4287894336029502,
+            0.7098193195046278,
+            0.07523034619013569
+          ],
+          "red_position": [
+            -0.2324402579344035,
+            0.3763481921577014,
+            0.08007318665248349
+          ],
+          "ball_position": [
+            -1.097614258407647,
+            0.5161121820059339,
+            0.04796921305515423
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.608347740847183
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.909095235753803
+          ],
+          "blue_ball_goal_distance": 2.432986096589594,
+          "red_ball_goal_distance": 0.547390485075434,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1850,
+          "time": 3.7,
+          "blue_position": [
+            -0.4299330623601821,
+            0.7424167264915775,
+            0.07520731862635896
+          ],
+          "red_position": [
+            -0.21758943241429066,
+            0.3504966629048301,
+            0.07919053200819416
+          ],
+          "ball_position": [
+            -1.1289364756516227,
+            0.4934981892595279,
+            0.047989077520035825
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.77342988768864
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91158136323083
+          ],
+          "blue_ball_goal_distance": 2.458966328872214,
+          "red_ball_goal_distance": 0.5161013962304167,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1900,
+          "time": 3.8000000000000003,
+          "blue_position": [
+            -0.43425349611311304,
+            0.7661750754226274,
+            0.07663463666813222
+          ],
+          "red_position": [
+            -0.1984329382114426,
+            0.34500369705412137,
+            0.0827955319783091
+          ],
+          "ball_position": [
+            -1.1602587493361665,
+            0.4708841557641996,
+            0.047986014870128456
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.921585382985999
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.910797158636328
+          ],
+          "blue_ball_goal_distance": 2.485275568596262,
+          "red_ball_goal_distance": 0.4858702041289443,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 1950,
+          "time": 3.9,
+          "blue_position": [
+            -0.4354986860972316,
+            0.7664137217638008,
+            0.07542413068482633
+          ],
+          "red_position": [
+            -0.1701872032905656,
+            0.3653574461928957,
+            0.07780364254355163
+          ],
+          "ball_position": [
+            -1.1915809805927202,
+            0.44827015290100175,
+            0.04799948022612301
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.985477803342143
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.91272227942838
+          ],
+          "blue_ball_goal_distance": 2.511903396552017,
+          "red_ball_goal_distance": 0.45690705069503185,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2000,
+          "time": 4.0,
+          "blue_position": [
+            -0.43532779511313563,
+            0.766516565228711,
+            0.0759483160798274
+          ],
+          "red_position": [
+            -0.1561509590354553,
+            0.3777628988800969,
+            0.08972973722284872
+          ],
+          "ball_position": [
+            -1.2229032447705412,
+            0.42565612626933047,
+            0.04800015509963587
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.953527214496212
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.9137344512786
+          ],
+          "blue_ball_goal_distance": 2.538839851293011,
+          "red_ball_goal_distance": 0.42946848229916124,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2050,
+          "time": 4.1,
+          "blue_position": [
+            -0.4351302923420324,
+            0.7658223936323351,
+            0.07519267627443575
+          ],
+          "red_position": [
+            -0.15647326288890376,
+            0.3762708209818439,
+            0.08689293904044501
+          ],
+          "ball_position": [
+            -1.254225493148687,
+            0.40304211104469795,
+            0.04800409959072339
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.95524108771954
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91424941634851
+          ],
+          "blue_ball_goal_distance": 2.566075172983066,
+          "red_ball_goal_distance": 0.4038654088663636,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2100,
+          "time": 4.2,
+          "blue_position": [
+            -0.4350267804678591,
+            0.7656369324726994,
+            0.07557470925315388
+          ],
+          "red_position": [
+            -0.166177220643553,
+            0.3581613687199894,
+            0.07565593009148514
+          ],
+          "ball_position": [
+            -1.2855477334999432,
+            0.38042810161531343,
+            0.047975055329143285
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.95523875621462
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914548802687392
+          ],
+          "blue_ball_goal_distance": 2.593599952453216,
+          "red_ball_goal_distance": 0.3804685504028127,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2150,
+          "time": 4.3,
+          "blue_position": [
+            -0.43492072781670493,
+            0.765631828123948,
+            0.0756016576911001
+          ],
+          "red_position": [
+            -0.18529279224759654,
+            0.32312712243474345,
+            0.07651459396795504
+          ],
+          "ball_position": [
+            -1.3168699989996766,
+            0.35781407402924936,
+            0.04796947895532377
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.954137993166775
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.914086577447414
+          ],
+          "blue_ball_goal_distance": 2.621405100948343,
+          "red_ball_goal_distance": 0.35970864376554157,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2200,
+          "time": 4.4,
+          "blue_position": [
+            -0.43482950788295865,
+            0.7656597782995631,
+            0.0755923609032729
+          ],
+          "red_position": [
+            -0.2019915217785463,
+            0.2797735872387198,
+            0.07552176607858653
+          ],
+          "ball_position": [
+            -1.3481922140359222,
+            0.3352000828767785,
+            0.04796874876362808
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.95487328751311
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.91134976995547
+          ],
+          "blue_ball_goal_distance": 2.649481724692518,
+          "red_ball_goal_distance": 0.34206618309286313,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2250,
+          "time": 4.5,
+          "blue_position": [
+            -0.4347657520676086,
+            0.7656733644775194,
+            0.07559153153027034
+          ],
+          "red_position": [
+            -0.22624919445819186,
+            0.22739646699314378,
+            0.0756805670912735
+          ],
+          "ball_position": [
+            -1.3795144842688774,
+            0.31258605187342564,
+            0.047959831975091356
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.955101733193679
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.90971838919733
+          ],
+          "blue_ball_goal_distance": 2.6778213778857185,
+          "red_ball_goal_distance": 0.3280444671155369,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2300,
+          "time": 4.6000000000000005,
+          "blue_position": [
+            -0.43470244384318285,
+            0.7656780383162375,
+            0.07559318172351324
+          ],
+          "red_position": [
+            -0.2535711209533419,
+            0.1673937588552224,
+            0.07555513196213502
+          ],
+          "ball_position": [
+            -1.4108366822544738,
+            0.28997207303117106,
+            0.04797635740762023
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.955084949829548
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.910244967973604
+          ],
+          "blue_ball_goal_distance": 2.7064156838342956,
+          "red_ball_goal_distance": 0.3181226816203977,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2350,
+          "time": 4.7,
+          "blue_position": [
+            -0.43460554548375124,
+            0.765712908817469,
+            0.07561778891224662
+          ],
+          "red_position": [
+            -0.27959628520383056,
+            0.10346260334977322,
+            0.07547263145368603
+          ],
+          "ball_position": [
+            -1.406169852657507,
+            0.26783311375693525,
+            0.047970725710877696
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            10.95512783429917
+          ],
+          "red_controls": [
+            18.35169039298259,
+            19.910370135429993
+          ],
+          "blue_ball_goal_distance": 2.699489406193473,
+          "red_ball_goal_distance": 0.2960631833652277,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2400,
+          "time": 4.8,
+          "blue_position": [
+            -0.43454193816272535,
+            0.7657150807824837,
+            0.07559160930616275
+          ],
+          "red_position": [
+            -0.2885172459983106,
+            0.10886997848215806,
+            0.09064899564005083
+          ],
+          "ball_position": [
+            -1.4002931631089377,
+            0.24568454179506108,
+            0.047999240022844565
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.376306284004855
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.911368804035654
+          ],
+          "blue_ball_goal_distance": 2.6915297386961123,
+          "red_ball_goal_distance": 0.27355317429670345,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": null
+        },
+        {
+          "step": 2440,
+          "time": 4.88,
+          "blue_position": [
+            -0.4344863104381501,
+            0.7657020539513518,
+            0.07558584078117095
+          ],
+          "red_position": [
+            -0.30491527755468334,
+            0.10931750781946728,
+            0.08014471538394391
+          ],
+          "ball_position": [
+            -1.3955918061469255,
+            0.22796566412196165,
+            0.047970740248917225
+          ],
+          "blue_controls": [
+            7.252468752195654,
+            7.376151105360108
+          ],
+          "red_controls": [
+            -18.872983208154064,
+            19.911422414039457
+          ],
+          "blue_ball_goal_distance": 2.685285805484983,
+          "red_ball_goal_distance": 0.25559696724897857,
+          "blue_touches_ball": false,
+          "red_touches_ball": false,
+          "scoring_player": "red"
+        }
+      ],
+      "failure_reason": null
+    }
+  ]
+}

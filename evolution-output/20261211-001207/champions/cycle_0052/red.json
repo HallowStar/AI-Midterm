@@ -1,0 +1,185 @@
+{
+  "format": "mujoco-football-brain",
+  "version": 1,
+  "input_count": 18,
+  "output_count": 2,
+  "input_names": [
+    "ball_local_x",
+    "ball_local_y",
+    "ball_local_z",
+    "goal_local_x",
+    "goal_local_y",
+    "goal_local_z",
+    "ball_velocity_local_x",
+    "ball_velocity_local_y",
+    "ball_velocity_local_z",
+    "robot_velocity_local_x",
+    "robot_velocity_local_y",
+    "robot_velocity_local_z",
+    "robot_yaw_rate",
+    "left_wheel_speed",
+    "right_wheel_speed",
+    "opponent_local_x",
+    "opponent_local_y",
+    "opponent_present"
+  ],
+  "output_names": [
+    "left_drive",
+    "right_drive"
+  ],
+  "neurons": [
+    {
+      "function": "oscillate_saw",
+      "inputs": [
+        {
+          "source": "constant",
+          "index": 7,
+          "weight": -0.5893329399747168,
+          "value": 0.30244994912853324
+        },
+        {
+          "source": "input",
+          "index": 17,
+          "weight": 1.959363288132789,
+          "value": 0.40503025434453077
+        }
+      ]
+    },
+    {
+      "function": "sign",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 7,
+          "weight": -0.8585599740996243,
+          "value": -0.610266097300327
+        }
+      ]
+    },
+    {
+      "function": "atan",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 14,
+          "weight": 1.74802279235919,
+          "value": 0.9832063262664542
+        }
+      ]
+    },
+    {
+      "function": "greater_than",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 12,
+          "weight": -1.242429126564667,
+          "value": -0.6618024467994361
+        },
+        {
+          "source": "constant",
+          "index": 3,
+          "weight": 0.2968360053564503,
+          "value": -0.6066807274961976
+        }
+      ]
+    },
+    {
+      "function": "differentiate",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 9,
+          "weight": -0.26347836434950844,
+          "value": 0.033368811994909875
+        }
+      ]
+    },
+    {
+      "function": "threshold",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 12,
+          "weight": -0.345799974275425,
+          "value": 0.03296775912470014
+        },
+        {
+          "source": "constant",
+          "index": 7,
+          "weight": 0.8568713152530294,
+          "value": -0.7408133110871349
+        },
+        {
+          "source": "input",
+          "index": 1,
+          "weight": -1.8500986805281538,
+          "value": 0.26678186289310274
+        }
+      ]
+    },
+    {
+      "function": "sum",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 6,
+          "weight": -1.0189854070401465,
+          "value": -1.2007174047543794
+        },
+        {
+          "source": "input",
+          "index": 12,
+          "weight": -0.09408341191193537,
+          "value": 0.24992040845344912
+        },
+        {
+          "source": "input",
+          "index": 0,
+          "weight": -0.5582303765861609,
+          "value": -0.036848155915560954
+        }
+      ]
+    },
+    {
+      "function": "divide",
+      "inputs": [
+        {
+          "source": "neuron",
+          "index": 3,
+          "weight": -1.8193784246275553,
+          "value": -0.3270049799188059
+        },
+        {
+          "source": "input",
+          "index": 7,
+          "weight": -1.798493732974075,
+          "value": 0.7358025890809475
+        }
+      ]
+    },
+    {
+      "function": "sign",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 15,
+          "weight": -2.0009391017728033,
+          "value": -0.5360554571953299
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "neuron": 1,
+      "weight": 1.4256677112188305,
+      "bias": -0.15056293406712762
+    },
+    {
+      "neuron": 2,
+      "weight": 1.4300197294486314,
+      "bias": 0.210792862452579
+    }
+  ]
+}

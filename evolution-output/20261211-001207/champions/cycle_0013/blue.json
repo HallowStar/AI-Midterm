@@ -1,0 +1,179 @@
+{
+  "format": "mujoco-football-brain",
+  "version": 1,
+  "input_count": 18,
+  "output_count": 2,
+  "input_names": [
+    "ball_local_x",
+    "ball_local_y",
+    "ball_local_z",
+    "goal_local_x",
+    "goal_local_y",
+    "goal_local_z",
+    "ball_velocity_local_x",
+    "ball_velocity_local_y",
+    "ball_velocity_local_z",
+    "robot_velocity_local_x",
+    "robot_velocity_local_y",
+    "robot_velocity_local_z",
+    "robot_yaw_rate",
+    "left_wheel_speed",
+    "right_wheel_speed",
+    "opponent_local_x",
+    "opponent_local_y",
+    "opponent_present"
+  ],
+  "output_names": [
+    "left_drive",
+    "right_drive"
+  ],
+  "neurons": [
+    {
+      "function": "differentiate",
+      "inputs": [
+        {
+          "source": "constant",
+          "index": 3,
+          "weight": 0.9797136062903513,
+          "value": -1.2623322399357508
+        }
+      ]
+    },
+    {
+      "function": "product",
+      "inputs": [
+        {
+          "source": "neuron",
+          "index": 1,
+          "weight": -0.34857157347509204,
+          "value": 0.11758887968544074
+        },
+        {
+          "source": "neuron",
+          "index": 5,
+          "weight": -1.7330445007836195,
+          "value": 0.6221484778268591
+        },
+        {
+          "source": "neuron",
+          "index": 3,
+          "weight": 0.14564218684710795,
+          "value": 0.9787274199691447
+        }
+      ]
+    },
+    {
+      "function": "oscillate_saw",
+      "inputs": [
+        {
+          "source": "constant",
+          "index": 2,
+          "weight": 0.9857904414917635,
+          "value": 0.6706589784223358
+        },
+        {
+          "source": "constant",
+          "index": 8,
+          "weight": -0.7409942155864249,
+          "value": -0.42972219869372047
+        }
+      ]
+    },
+    {
+      "function": "absolute",
+      "inputs": [
+        {
+          "source": "neuron",
+          "index": 6,
+          "weight": -0.8657989518965927,
+          "value": 0.05900637362969349
+        }
+      ]
+    },
+    {
+      "function": "absolute",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 6,
+          "weight": -0.07473039853668029,
+          "value": -1.0382795395132036
+        }
+      ]
+    },
+    {
+      "function": "sigmoid",
+      "inputs": [
+        {
+          "source": "constant",
+          "index": 9,
+          "weight": -0.5993776897334313,
+          "value": 0.7009219752054737
+        }
+      ]
+    },
+    {
+      "function": "sigmoid",
+      "inputs": [
+        {
+          "source": "neuron",
+          "index": 0,
+          "weight": 0.560219286432913,
+          "value": 0.1408165831666254
+        }
+      ]
+    },
+    {
+      "function": "greater_than",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 17,
+          "weight": -0.7583031258964495,
+          "value": 0.6075111899039588
+        },
+        {
+          "source": "neuron",
+          "index": 8,
+          "weight": 1.0561524641982247,
+          "value": 0.1061509153680435
+        }
+      ]
+    },
+    {
+      "function": "if",
+      "inputs": [
+        {
+          "source": "input",
+          "index": 11,
+          "weight": 1.7160846976744473,
+          "value": -0.23490088860426236
+        },
+        {
+          "source": "neuron",
+          "index": 3,
+          "weight": 0.999527907535547,
+          "value": 0.8389274233503328
+        },
+        {
+          "source": "input",
+          "index": 1,
+          "weight": 1.4907297338721706,
+          "value": -0.2870276272412413
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "neuron": 4,
+      "weight": 0.5786661148992764,
+      "bias": 0.3378921404982569
+    },
+    {
+      "neuron": 8,
+      "weight": 2.2249691998670973,
+      "bias": 0.3881409843501251
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "cycles": 100,
+  "population_size": 256,
+  "workers": 7,
+  "neurons": 8,
+  "max_neurons": 32,
+  "trial_seconds": 12.0,
+  "settle_seconds": 0.25,
+  "control_hz": 10.0,
+  "drop_variants": 3,
+  "ball_spin": 12.0,
+  "ball_horizontal_speed": 0.5,
+  "position_scale": 2.0,
+  "velocity_scale": 3.0,
+  "wheel_speed_scale": 20.0,
+  "max_velocity": 40.0,
+  "pitch_limit": 3.0,
+  "no_stop_on_goal": false,
+  "survival_ratio": 0.2,
+  "no_elitism": false,
+  "mutation_rate": 0.1,
+  "node_add_rate": null,
+  "node_remove_rate": null,
+  "crossover_ratio": 0.5,
+  "recombination_mutation_scale": 0.5,
+  "seed": null,
+  "blue_seed_genome": null,
+  "red_seed_genome": null,
+  "output_dir": "/Users/cagaprawira/Documents/Univ Files/Y3S1/CM3020 - AI/Midterm/mujoco_football_v1/evolution-output/20261211-001207",
+  "project": "mujoco-football-coevolution",
+  "task": "two-goal",
+  "mjcf": "/Users/cagaprawira/Documents/Univ Files/Y3S1/CM3020 - AI/Midterm/mujoco_football_v1/scene.xml",
+  "stop_on_goal": true,
+  "trial_layouts": [
+    {
+      "duration_seconds": 12.0,
+      "ball_angular_velocity": [
+        -3.0054127309971257,
+        7.491356845279949,
+        -0.3619553682493901
+      ],
+      "ball_linear_velocity": [
+        0.13916049187165588,
+        0.34218658726639456,
+        0.0
+      ]
+    },
+    {
+      "duration_seconds": 12.0,
+      "ball_angular_velocity": [
+        11.471653587370678,
+        11.463407827520733,
+        8.209785814315392
+      ],
+      "ball_linear_velocity": [
+        0.09174356448375497,
+        -0.19929803645545732,
+        0.0
+      ]
+    },
+    {
+      "duration_seconds": 12.0,
+      "ball_angular_velocity": [
+        3.677601363085703,
+        -4.538645157563123,
+        11.043614415676274
+      ],
+      "ball_linear_velocity": [
+        0.23124909668414287,
+        0.27783716845660744,
+        0.0
+      ]
+    }
+  ],
+  "input_names": [
+    "ball_local_x",
+    "ball_local_y",
+    "ball_local_z",
+    "goal_local_x",
+    "goal_local_y",
+    "goal_local_z",
+    "ball_velocity_local_x",
+    "ball_velocity_local_y",
+    "ball_velocity_local_z",
+    "robot_velocity_local_x",
+    "robot_velocity_local_y",
+    "robot_velocity_local_z",
+    "robot_yaw_rate",
+    "left_wheel_speed",
+    "right_wheel_speed",
+    "opponent_local_x",
+    "opponent_local_y",
+    "opponent_present"
+  ],
+  "output_names": [
+    "left_drive",
+    "right_drive"
+  ],
+  "roles": [
+    "blue",
+    "red"
+  ],
+  "alternating_schedule": "blue population vs latest red champion, then red population vs new blue champion",
+  "steps_per_creature": 18000,
+  "ball_radius": 0.048,
+  "ball_drop_position": [
+    0.0,
+    0.0,
+    0.55
+  ]
+}
