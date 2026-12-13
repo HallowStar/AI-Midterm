@@ -285,7 +285,7 @@ class Simulation:
         previous_positions = {role: value.copy()
                               for role, value in initial_positions.items()}
         initial_ball = self.data.xpos[self.ball_id].copy()
-        previous_ball = initial_ball.copy()
+        previous_ball = ball.copy()
         values = self._initial_metrics(initial_positions, initial_ball)
         trace = []
         ball_path = max_ball_speed = 0.0
@@ -294,6 +294,12 @@ class Simulation:
         failure = None
         elapsed_steps = 0
         invalid = False
+
+        # Initilaize shared match state
+        self.last_ball_touch_role = None
+        self.last_ball_touch_time = None
+        self.goal_last_touch_role = None
+        self.own_goal_by = None
 
         for step in range(1, total_steps + 1):
             if (step - 1) % self.interval_steps == 0:
@@ -309,13 +315,18 @@ class Simulation:
 
             ball = self.data.xpos[self.ball_id].copy()
             ball_velocity = self._ball_velocity()
+
             ball_path += float(np.linalg.norm(ball - previous_ball))
-            previous_ball = ball
+
             max_ball_speed = max(max_ball_speed, float(
                 np.linalg.norm(ball_velocity)))
+
             contacts, bots_touching = self._contact_flags()
+
             self._update_metrics(values, previous_positions,
-                                 ball, contacts, bots_touching)
+                                 ball, previous_ball, contacts, bots_touching)
+
+            previous_ball = ball.copy()
 
             scorer = self.scored_by() or scorer
             if scorer and first_goal_step is None:
@@ -348,9 +359,29 @@ class Simulation:
                 "ball_goal_initial": _planar_distance(initial_ball, self.goal_positions[role]),
                 "ball_goal_min": _planar_distance(initial_ball, self.goal_positions[role]),
                 "ball_min": _planar_distance(initial_ball, initial_positions[role]),
-                "events": 0, "ball_seconds": 0.0, "near_seconds": 0.0,
-                "bot_events": 0, "effort": 0.0, "effort_max": 0.0,
-                "had_ball": False, "had_bot": False, "out": False,
+                "events": 0,
+                "ball_seconds": 0.0,
+                "near_seconds": 0.0,
+                "bot_events": 0,
+                "effort": 0.0,
+                "effort_max": 0.0,
+                "had_ball": False,
+                "had_bot": False,
+                "out": False,
+                "controlled_ball_progress": 0,
+                "stationary_collision_seconds": 0.0, "max_stationary_collision_duration": 0.0, "collision_excess_seconds": 0.0,
+                "uncontrolled_ball_seconds": 0.0,
+                "uncontrolled_excess_seconds": 0.0,
+                "pursuit_seconds": 0.0,
+                "backward_ball_distance": 0.0,
+                "backward_ball_seconds": 0.0,
+                "backward_excess_seconds": 0.0,
+                "own_goal": False,
+                "average_planar_speed": 0.0,
+                "stationary_collision_timer": 0.0,
+                "uncontrolled_ball_timer": 0.0,
+                "backward_ball_timer": 0.0,
+                "current_backward_distance": 0.0,
             }
             for role in ROLES
         }
@@ -359,10 +390,84 @@ class Simulation:
         return (np.all(np.isfinite(self.data.qpos)) and np.all(np.isfinite(self.data.qvel))
                 and np.max(np.abs(self.data.qvel), initial=0.0) <= self.max_velocity)
 
-    def _update_metrics(self, values, previous_positions, ball, contacts, bots_touching) -> None:
+    def _update_metrics(self, values, previous_positions, ball, previous_ball,  contacts, bots_touching) -> None:
+        elapsed_time = self.data.time
+
+        # Determine the last robot that touched the ball
+        if contacts['blue'] and contacts['red']:
+            self.last_ball_touch_role = None
+            self.last_ball_touch_time = elapsed_time
+
+        elif contacts['blue']:
+            self.last_ball_touch_role = 'blue'
+            self.last_ball_touch_time = elapsed_time
+
+        elif contacts['red']:
+            self.last_ball_touch_role = 'red'
+            self.last_ball_touch_time = elapsed_time
+
+        # Determines which robot can receive ball progress rewards at the current step.
+        movement_owner = None
+
+        if self.last_ball_touch_time is not None:
+            time_since_touch = elapsed_time - self.last_ball_touch_time
+
+            # Threshold for
+            if time_since_touch <= 2.0:
+                movement_owner = self.last_ball_touch_role
+
+        # Controlled ball progress
+        delta_x = float(ball[0] - previous_ball[0])
+
+        # blue -> positive, red -> negative)
+        if movement_owner == "blue":
+            values['blue']['controlled_ball_progress'] += delta_x
+
+        elif movement_owner == "red":
+            values['red']['controlled_ball_progress'] -= delta_x
+
+        # Statitionary collision detection
+        dt = float(self.model.opt.timestep)
+
+        # Calculate the speed of the robot
+        blue_speed = float(np.linalg.norm(self._velocity("blue")[:2]))
+
+        red_speed = float(np.linalg.norm(self._velocity("red")[:2]))
+
+        # Determine whether the robots are stuck
+        stationary_collision = (
+            bots_touching and blue_speed < 0.05 and red_speed < 0.05
+        )
+
         for role in ROLES:
             position = self._position(role)
             info = values[role]
+
+            # Stationary collision measurements
+            if stationary_collision:
+                previous_timer = info["stationary_collision_timer"]
+
+                info['stationary_collision_timer'] += dt
+
+                current_timer = info['stationary_collision_timer']
+
+                info["stationary_collision_seconds"] += dt
+
+                info["max_stationary_collision_duration"] = max(
+                    info["max_stationary_collision_duration"],
+                    current_timer
+                )
+
+                previous_excess = max(0.0, previous_timer - 2.0)
+                current_excess = max(0.0, current_timer - 2.0)
+
+                info["collision_excess_seconds"] += (
+                    current_excess - previous_excess
+                )
+
+            else:
+                info["stationary_collision_timer"] = 0.0
+
             info["path"] += float(np.linalg.norm(position -
                                   previous_positions[role]))
             previous_positions[role] = position
@@ -421,6 +526,10 @@ class Simulation:
                 info["effort"] /
                 max(1, elapsed_steps), info["effort_max"], invalid,
                 bool(info["out"]),
+                controlled_ball_progress=info['controlled_ball_progress'],
+                stationary_collision_seconds=info['stationary_collision_seconds'],
+                max_stationary_collision_duration=info["max_stationary_collision_duration"],
+                collision_excess_seconds=info["collision_excess_seconds"]
             )
         return agents
 

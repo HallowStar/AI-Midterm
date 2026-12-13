@@ -59,3 +59,6 @@ def calculate_fitness_complex(report: MatchReport, role: str) -> float:
     value = goal + min(1.0, ball_progress) + .5 * \
         min(1.0, player_progress) + .5 * proximity + contact
     return float(value) if math.isfinite(value) else 0.0
+
+def calculate_fitness_custom(report: MatchReport, role : str):
+    player = report.agent(role)

@@ -65,6 +65,30 @@ class AgentRunMetrics:
     invalid_state: bool
     # Whether this player left the permitted pitch area.
     out_of_bounds: bool
+    # Net ball progress towards opponent's goal
+    controlled_ball_progress: float
+    # Total stationary collision time
+    stationary_collision_seconds: float
+    # Longest stationary collision
+    max_stationary_collision_duration: float
+    # Collision time between two robots exceeding grace period
+    collision_excess_seconds: float
+    # Total qualifying inactivity time
+    uncontrolled_ball_seconds: float
+    # Inactivity exceeding grace period
+    uncontrolled_excess_seconds: float
+    # Time spent actively pursuing the ball
+    pursuit_seconds: float
+    # Backward ball displacement
+    backward_ball_distance: float
+    # Backward movement duration
+    backward_ball_seconds: float
+    # Backward movement exceeding grace period
+    backward_excess_seconds: float
+    # Robot conceding own goal
+    own_goal: float
+    # Average horizontal movement speed
+    average_planar_speed: float
 
 
 @dataclass(frozen=True)
@@ -123,6 +147,14 @@ class MatchReport:
     trace: list[MatchStepSample] = field(default_factory=list)
     # Diagnostic text when the simulator encountered an evaluation failure.
     failure_reason: str | None = None
+    # Last robot touching the ball
+    last_ball_touch_role: str
+    # Simulation time on the latest touch
+    last_ball_touch_time: float
+    # Last robot touching the ball when a goal occurs
+    goal_last_touch_role: str
+    # Robot that does an own goal
+    own_goal_by: str
 
     def agent(self, role: str) -> AgentRunMetrics:
         return self.blue if role == "blue" else self.red
