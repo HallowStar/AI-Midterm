@@ -329,7 +329,9 @@ class Simulation:
 
             previous_ball = ball.copy()
 
+
             scorer = self.scored_by() or scorer
+
             if scorer and first_goal_step is None:
                 first_goal_step, termination = step, "goal"
             if step % self.interval_steps == 0 or step == total_steps or scorer:
@@ -445,6 +447,55 @@ class Simulation:
         for role in ROLES:
             position = self._position(role)
             info = values[role]
+
+            # Backward ball movement detection
+            signed_progress = delta_x if role == "blue" else -delta_x
+
+            is_moving_backward = (
+                movement_owner == role and signed_progress < -0.000001
+            )
+
+            if is_moving_backward:
+                backward_distance = -signed_progress
+
+                # store the previous continious duration and distance
+                previous_timer = info['backward_ball_timer']
+                previous_distance = info["current_backward_distance"]
+
+                # Increase the current backward movement
+                info["backward_ball_timer"] += dt
+                info["current_backward_distance"] += backward_distance
+
+                # Increase total backward distance
+                info["backward_ball_distance"] += backward_distance
+                info["backward_ball_seconds"] += dt
+
+                # Get updated continuous measurements
+                current_timer = info["backward_ball_timer"]
+                current_distance = info["current_backward_distance"]
+
+                # Calculate qualifying excess before this step
+                previous_excess = (
+                    max(0.0, previous_timer - 1.5)
+                    if previous_distance >= 0.15
+                    else 0.0
+                )
+
+                # Calculate whether the backward movement is excessive
+                current_excess = (
+                    max(0.0, current_timer - 1.5)
+                    if current_distance >= 0.15
+                    else 0.0
+                )
+
+                # How long the excessive movement took
+                info["backward_excess_seconds"] += (
+                    current_excess - previous_excess
+                )
+
+            else:
+                info["backward_ball_timer"] = 0.0
+                info["current_backward_distance"] = 0.0
 
             # Stationary collision measurements
             if stationary_collision:
@@ -604,6 +655,9 @@ class Simulation:
                 uncontrolled_ball_seconds=info["uncontrolled_ball_seconds"],
                 uncontrolled_excess_seconds=info["uncontrolled_excess_seconds"],
                 pursuit_seconds=info["pursuit_seconds"],
+                backward_ball_distance=info["backward_ball_distance"],
+                backward_ball_seconds=info["backward_ball_seconds"],
+                backward_excess_seconds=info["backward_excess_seconds"],
             )
         return agents
 
