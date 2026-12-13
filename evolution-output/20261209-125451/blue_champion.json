@@ -23,10 +23,7 @@
     "opponent_local_y",
     "opponent_present"
   ],
-  "output_names": [
-    "left_drive",
-    "right_drive"
-  ],
+  "output_names": ["left_drive", "right_drive"],
   "neurons": [
     {
       "function": "oscillate_saw",
