@@ -86,7 +86,7 @@ class AgentRunMetrics:
     # Backward movement exceeding grace period
     backward_excess_seconds: float
     # Robot conceding own goal
-    own_goal: float
+    own_goal: bool
     # Average horizontal movement speed
     average_planar_speed: float
 
@@ -147,14 +147,15 @@ class MatchReport:
     trace: list[MatchStepSample] = field(default_factory=list)
     # Diagnostic text when the simulator encountered an evaluation failure.
     failure_reason: str | None = None
+
     # Last robot touching the ball
-    last_ball_touch_role: str
+    last_ball_touch_role: str | None 
     # Simulation time on the latest touch
-    last_ball_touch_time: float
+    last_ball_touch_time: float | None 
     # Last robot touching the ball when a goal occurs
-    goal_last_touch_role: str
+    goal_last_touch_role: str | None 
     # Robot that does an own goal
-    own_goal_by: str
+    own_goal_by: str | None 
 
     def agent(self, role: str) -> AgentRunMetrics:
         return self.blue if role == "blue" else self.red

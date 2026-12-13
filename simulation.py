@@ -286,7 +286,7 @@ class Simulation:
         previous_positions = {role: value.copy()
                               for role, value in initial_positions.items()}
         initial_ball = self.data.xpos[self.ball_id].copy()
-        previous_ball = ball.copy()
+        previous_ball = initial_ball.copy()
         values = self._initial_metrics(initial_positions, initial_ball)
         trace = []
         ball_path = max_ball_speed = 0.0
@@ -329,11 +329,21 @@ class Simulation:
 
             previous_ball = ball.copy()
 
-
+            # Check whether the ball has entered their goal
             scorer = self.scored_by() or scorer
 
             if scorer and first_goal_step is None:
                 first_goal_step, termination = step, "goal"
+
+                # Save the last robot that touched the ball after scoring
+                self.goal_last_touch_role = self.last_ball_touch_role
+
+                # Store the robot that scored own goal
+                if self.goal_last_touch_role is not None and self.goal_last_touch_role != scorer:
+                    self.own_goal_by = self.last_ball_touch_role
+
+                    values[self.own_goal_by]['own_goal'] = True
+
             if step % self.interval_steps == 0 or step == total_steps or scorer:
                 trace.append(self._trace_sample(step, ball, contacts, scorer))
             if bool(np.max(np.abs(ball[:2])) > self.pitch_limit) or any(values[role]["out"] for role in ROLES):
@@ -351,7 +361,7 @@ class Simulation:
                            _tuple(initial_ball), _tuple(
                                self.data.xpos[self.ball_id]),
                            ball_path, max_ball_speed, agents["blue"], agents["red"],
-                           trace if retain_trace else [], failure)
+                           trace if retain_trace else [], failure, last_ball_touch_role=self.last_ball_touch_role, last_ball_touch_time=self.last_ball_touch_time, goal_last_touch_role=self.goal_last_touch_role, own_goal_by=self.own_goal_by)
 
     def _initial_metrics(self, initial_positions, initial_ball):
         return {
@@ -371,7 +381,7 @@ class Simulation:
                 "had_ball": False,
                 "had_bot": False,
                 "out": False,
-                "controlled_ball_progress": 0,
+                "controlled_ball_progress": 0.0,
                 "stationary_collision_seconds": 0.0, "max_stationary_collision_duration": 0.0, "collision_excess_seconds": 0.0,
                 "uncontrolled_ball_seconds": 0.0,
                 "uncontrolled_excess_seconds": 0.0,
@@ -382,8 +392,7 @@ class Simulation:
                 "backward_ball_seconds": 0.0,
                 "backward_excess_seconds": 0.0,
                 "own_goal": False,
-                "average_planar_speed": 0.0,
-                "stationary_collision_timer": 0.0,
+                "planar_speed_integral": 0.0,
                 "uncontrolled_ball_timer": 0.0,
                 "backward_ball_timer": 0.0,
                 "current_backward_distance": 0.0,
@@ -447,6 +456,11 @@ class Simulation:
         for role in ROLES:
             position = self._position(role)
             info = values[role]
+
+            # Select the robot's horizontal speed
+            planar_speed = blue_speed if role == "blue" else red_speed
+
+            info["planar_speed_integral"] += planar_speed * dt
 
             # Backward ball movement detection
             signed_progress = delta_x if role == "blue" else -delta_x
@@ -630,11 +644,20 @@ class Simulation:
         )
 
     def _make_agent_reports(self, values, initial_positions, elapsed_steps, invalid):
+
         agents = {}
         for role in ROLES:
             info = values[role]
             position = self._position(role)
             ball = self.data.xpos[self.ball_id]
+
+            elapsed_seconds = elapsed_steps * self.model.opt.timestep
+            average_planar_speed = (
+                info["planar_speed_integral"] / elapsed_seconds
+                if elapsed_seconds > 0
+                else 0.0
+            )
+
             agents[role] = AgentRunMetrics(
                 role, _tuple(initial_positions[role]), _tuple(
                     position), info["path"],
@@ -658,6 +681,8 @@ class Simulation:
                 backward_ball_distance=info["backward_ball_distance"],
                 backward_ball_seconds=info["backward_ball_seconds"],
                 backward_excess_seconds=info["backward_excess_seconds"],
+                own_goal=info["own_goal"],
+                average_planar_speed=average_planar_speed
             )
         return agents
 
