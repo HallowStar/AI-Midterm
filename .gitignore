@@ -1,0 +1,8 @@
+/evolution-output/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+venv/
+nohup.out
