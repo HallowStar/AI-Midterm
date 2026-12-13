@@ -14,6 +14,7 @@ from fitness import calculate_fitness
 from genome import Genome
 from metrics import AgentRunMetrics, CoevolutionContext, MatchReport, MatchStepSample
 from network import RecurrentNetwork
+from collections import deque
 
 
 ROLES = ("blue", "red")
@@ -373,6 +374,8 @@ class Simulation:
                 "uncontrolled_ball_seconds": 0.0,
                 "uncontrolled_excess_seconds": 0.0,
                 "pursuit_seconds": 0.0,
+                "uncontrolled_ball_timer": 0.0,
+                "ball_distance_history": deque(),
                 "backward_ball_distance": 0.0,
                 "backward_ball_seconds": 0.0,
                 "backward_excess_seconds": 0.0,
@@ -478,8 +481,76 @@ class Simulation:
                 position, self.goal_positions[role]))
             info["ball_goal_min"] = min(
                 info["ball_goal_min"], _planar_distance(ball, self.goal_positions[role]))
+
             ball_distance = _planar_distance(position, ball)
+
             info["ball_min"] = min(info["ball_min"], ball_distance)
+
+            # Uncontrolled ball measurement
+            history = info['ball_distance_history']
+
+            # Store current time and distance between robot to ball
+            history.append((elapsed_time, ball_distance))
+
+            # Retain the sample at or just before one second ago & remove outdated ones
+            while (
+                len(history) > 1
+                and history[1][0] <= elapsed_time - 1.0
+            ):
+                history.popleft()
+
+            # Check whether enough history is available
+            has_history = (
+                elapsed_time - history[0][0] >= 1.0
+            )
+
+            is_pursuing = False
+
+            if has_history:
+                previous_ball_distance = history[0][1]
+
+                # Check whether robot is close with the ball
+                distance_reduction = previous_ball_distance - ball_distance
+
+                # Robot must close the gap at least 0.10m
+                is_pursuing = distance_reduction >= 0.10
+
+            # Record pursuit duration
+            if is_pursuing:
+                info["pursuit_seconds"] += dt
+
+            # Determine whether the robot is ignoring the ball
+            uncontrolled_ball = (
+                has_history
+                and not contacts["blue"]
+                and not contacts["red"]
+                and ball_distance > 0.70
+                and not is_pursuing
+            )
+
+            # Track uncontrolled ball duration
+            if uncontrolled_ball:
+
+                previous_timer = info["uncontrolled_ball_timer"]
+
+                info["uncontrolled_ball_timer"] += dt
+
+                current_timer = info["uncontrolled_ball_timer"]
+
+                info["uncontrolled_ball_seconds"] += dt
+
+                # Accumulate only time beyond the grace period
+                previous_excess = max(0.0, previous_timer - 5.61)
+
+                current_excess = max(0.0, current_timer - 5.61)
+
+                info["uncontrolled_excess_seconds"] += (
+                    current_excess - previous_excess
+                )
+
+            else:
+                info["uncontrolled_ball_timer"] = 0.0
+
             if ball_distance <= .35:
                 info["near_seconds"] += self.model.opt.timestep
             if contacts[role]:
@@ -529,7 +600,10 @@ class Simulation:
                 controlled_ball_progress=info['controlled_ball_progress'],
                 stationary_collision_seconds=info['stationary_collision_seconds'],
                 max_stationary_collision_duration=info["max_stationary_collision_duration"],
-                collision_excess_seconds=info["collision_excess_seconds"]
+                collision_excess_seconds=info["collision_excess_seconds"],
+                uncontrolled_ball_seconds=info["uncontrolled_ball_seconds"],
+                uncontrolled_excess_seconds=info["uncontrolled_excess_seconds"],
+                pursuit_seconds=info["pursuit_seconds"],
             )
         return agents
 
