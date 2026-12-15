@@ -149,13 +149,13 @@ class MatchReport:
     failure_reason: str | None = None
 
     # Last robot touching the ball
-    last_ball_touch_role: str | None 
+    last_ball_touch_role: str | None = None
     # Simulation time on the latest touch
-    last_ball_touch_time: float | None 
+    last_ball_touch_time: float | None = None
     # Last robot touching the ball when a goal occurs
-    goal_last_touch_role: str | None 
+    goal_last_touch_role: str | None = None
     # Robot that does an own goal
-    own_goal_by: str | None 
+    own_goal_by: str | None = None
 
     def agent(self, role: str) -> AgentRunMetrics:
         return self.blue if role == "blue" else self.red
