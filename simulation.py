@@ -256,17 +256,93 @@ class Simulation:
                 player_contact = True
         return ball_contacts, player_contact
 
-    def scored_by(self) -> str | None:
-        """Apply the complete-ball-over-line scoring rule at either goal."""
-        ball = self.data.xpos[self.ball_id]
-        if abs(ball[1]) + self.ball_radius >= self.goal_half_width:
-            return None
-        if ball[2] + self.ball_radius >= self.crossbar_bottom:
-            return None
-        if ball[0] - self.ball_radius > self.goal_lines["blue"]:
-            return "blue"
-        if ball[0] + self.ball_radius < self.goal_lines["red"]:
-            return "red"
+    def scored_by(
+        self, previous_ball, ball, goal_crossing_valid
+    ) -> str | None:
+        """Detect a valid ball crossing through either goal."""
+
+        radius = self.ball_radius
+
+        for role in ROLES:
+
+            # Blue attacks positive x.
+            # Red attacks negative x.
+            direction = 1.0 if role == "blue" else -1.0
+
+            goal_line = self.goal_lines[role]
+
+            # Signed distance from the goal line.
+            previous_depth = direction * (
+                float(previous_ball[0]) - goal_line
+            )
+
+            current_depth = direction * (
+                float(ball[0]) - goal_line
+            )
+
+            # Reset when the entire ball is on the playing-field side of the goal line.
+            if current_depth <= -radius:
+                goal_crossing_valid[role] = False
+                continue
+
+            # Begin a new crossing from the playing field.
+            if previous_depth <= -radius:
+                goal_crossing_valid[role] = True
+
+            # Reject crossings that did not originate from the playing-field side.
+            if not goal_crossing_valid[role]:
+                continue
+
+            # Determine the portion of this timestep during which the ball crosses the goal line.
+            depth_change = current_depth - previous_depth
+
+            start_fraction = 0.0
+            end_fraction = 1.0
+
+            if previous_depth < -radius:
+                start_fraction = (
+                    -radius - previous_depth
+                ) / depth_change
+
+            if current_depth > radius:
+                end_fraction = (
+                    radius - previous_depth
+                ) / depth_change
+
+            # Check the ball's position throughout the relevant crossing interval.
+            for fraction in (start_fraction, end_fraction):
+
+                crossing_position = (
+                    previous_ball
+                    + fraction * (ball - previous_ball)
+                )
+
+                between_goalposts = (
+                    abs(crossing_position[1]) + radius
+                    < self.goal_half_width
+                )
+
+                below_crossbar = (
+                    crossing_position[2] + radius
+                    < self.crossbar_bottom
+                )
+
+                # Invalidate the entire crossing if the ball travels outside the goal opening.
+                if not between_goalposts or not below_crossbar:
+                    goal_crossing_valid[role] = False
+                    break
+
+            # The entire ball must cross the goal line.
+            if current_depth > radius:
+
+                valid_goal = goal_crossing_valid[role]
+
+                # Complete the crossing evaluation.
+                goal_crossing_valid[role] = False
+
+                if valid_goal:
+                    return role
+
         return None
 
     def _tilt(self, role: str) -> float:
@@ -302,6 +378,11 @@ class Simulation:
         self.goal_last_touch_role = None
         self.own_goal_by = None
 
+        # Track valid goals for each goal
+        goal_crossing_valid = {
+            role: False for role in ROLES
+        }
+
         for step in range(1, total_steps + 1):
             if (step - 1) % self.interval_steps == 0:
                 for role in ROLES:
@@ -327,10 +408,15 @@ class Simulation:
             self._update_metrics(values, previous_positions,
                                  ball, previous_ball, contacts, bots_touching)
 
+            if scorer is None:
+                scorer = self.scored_by(
+                    previous_ball=previous_ball, ball=ball, goal_crossing_valid=goal_crossing_valid
+                )
+
             previous_ball = ball.copy()
 
             # Check whether the ball has entered their goal
-            scorer = self.scored_by() or scorer
+            # scorer = self.scored_by() or scorer
 
             if scorer and first_goal_step is None:
                 first_goal_step, termination = step, "goal"
@@ -373,6 +459,10 @@ class Simulation:
                 "ball_goal_min": _planar_distance(initial_ball, self.goal_positions[role]),
                 "ball_min": _planar_distance(initial_ball, initial_positions[role]),
                 "events": 0,
+                "productive_ball_contact_events": 0,
+                "pending_contact_time": None,
+                "pending_contact_x": None,
+                "last_productive_contact_time": -1.0,
                 "ball_seconds": 0.0,
                 "near_seconds": 0.0,
                 "bot_events": 0,
@@ -396,6 +486,7 @@ class Simulation:
                 "uncontrolled_ball_timer": 0.0,
                 "backward_ball_timer": 0.0,
                 "current_backward_distance": 0.0,
+                "ball_pursuit_progress": 0.0
             }
             for role in ROLES
         }
@@ -403,6 +494,30 @@ class Simulation:
     def _state_is_valid(self) -> bool:
         return (np.all(np.isfinite(self.data.qpos)) and np.all(np.isfinite(self.data.qvel))
                 and np.max(np.abs(self.data.qvel), initial=0.0) <= self.max_velocity)
+
+    def _ball_goal_opening_distance(self, ball, role):
+        """Calculate planar distance to the attacking goal opening."""
+
+        goal_x = self.goal_lines[role]
+
+        # Available opening for the centre of the ball.
+        opening_half_width = max(
+            0.0,
+            self.goal_half_width - self.ball_radius
+        )
+
+        # Find the closest point within the goal opening.
+        closest_goal_y = float(np.clip(
+            ball[1],
+            -opening_half_width,
+            opening_half_width
+        ))
+
+        # Calculate the planar distance.
+        return math.hypot(
+            float(ball[0]) - goal_x,
+            float(ball[1]) - closest_goal_y
+        )
 
     def _update_metrics(self, values, previous_positions, ball, previous_ball,  contacts, bots_touching) -> None:
         elapsed_time = self.data.time
@@ -420,25 +535,38 @@ class Simulation:
             self.last_ball_touch_role = 'red'
             self.last_ball_touch_time = elapsed_time
 
-        # Determines which robot can receive ball progress rewards at the current step.
+        # Determine which robot to receive the ball progress reward
+        controlled_progress_owner = None
         movement_owner = None
 
         if self.last_ball_touch_time is not None:
             time_since_touch = elapsed_time - self.last_ball_touch_time
 
-            # Threshold for
+            # Threshold for controlled progress
+            if time_since_touch <= 1.0:
+                controlled_progress_owner = self.last_ball_touch_role
+
+            # Threshold for backward ball movement
             if time_since_touch <= 2.0:
                 movement_owner = self.last_ball_touch_role
 
+        if controlled_progress_owner is not None:
+            previous_goal_distance = self._ball_goal_opening_distance(
+                previous_ball,
+                controlled_progress_owner
+            )
+
+            current_goal_distance = self._ball_goal_opening_distance(
+                ball,
+                controlled_progress_owner
+            )
+
+            ball_progress = previous_goal_distance - current_goal_distance
+
+            values[controlled_progress_owner]["controlled_ball_progress"] += ball_progress
+
         # Controlled ball progress
         delta_x = float(ball[0] - previous_ball[0])
-
-        # blue -> positive, red -> negative)
-        if movement_owner == "blue":
-            values['blue']['controlled_ball_progress'] += delta_x
-
-        elif movement_owner == "red":
-            values['red']['controlled_ball_progress'] -= delta_x
 
         # Statitionary collision detection
         dt = float(self.model.opt.timestep)
@@ -456,6 +584,56 @@ class Simulation:
         for role in ROLES:
             position = self._position(role)
             info = values[role]
+
+            # Calculating active robot pursuiting the ball progress
+            pursuit_progress = self._calculate_ball_pursuit_progress(
+                position=position, previous_position=previous_positions[role], ball=ball, previous_ball=previous_ball)
+
+            info['ball_pursuit_progress'] += pursuit_progress
+
+            opponent = "red" if role == "blue" else "blue"
+
+            new_contact = contacts[role] and not info["had_ball"]
+
+            # Opponent contact cancels the current assessment.
+            if contacts[opponent]:
+                info["pending_contact_time"] = None
+                info["pending_contact_x"] = None
+
+            else:
+                cooldown_finished = (
+                    elapsed_time - info['last_productive_contact_time'] >= 0.5
+                )
+
+                # Assess one new contact episode
+                if (new_contact and cooldown_finished and info['pending_contact_time'] is None
+                        ):
+                    info["pending_contact_time"] = elapsed_time
+                    info["pending_contact_x"] = float(ball[0])
+
+                if info['pending_contact_time'] is not None:
+                    time_since_touch = (
+                        elapsed_time - info["pending_contact_time"]
+                    )
+
+                    if time_since_touch > 1.0:
+                        info['pending_contact_time'] = None
+                        info["pending_contact_x"] = None
+
+                    else:
+                        forward_distance = (
+                            float(ball[0]) - info['pending_contact_x']
+                        )
+
+                        if role == "red":
+                            forward_distance = -forward_distance
+
+                        if forward_distance >= 0.05:
+                            info["productive_ball_contact_events"] += 1
+                            info["last_productive_contact_time"] = elapsed_time
+
+                            info["pending_contact_time"] = None
+                            info["pending_contact_x"] = None
 
             # Select the robot's horizontal speed
             planar_speed = blue_speed if role == "blue" else red_speed
@@ -631,6 +809,49 @@ class Simulation:
             info["out"] = info["out"] or bool(
                 np.max(np.abs(position[:2])) > self.pitch_limit)
 
+    def _calculate_ball_pursuit_progress(
+        self, position, previous_position,
+        ball, previous_ball
+    ):
+        """Measure active robot movement towards the ball."""
+
+        # Distance before the robot and ball moved.
+        previous_distance = _planar_distance(previous_position, previous_ball)
+
+        # Current distance after both have moved.
+        current_distance = _planar_distance(position, ball)
+
+        # Distance assuming only the robot moved.
+        robot_only_distance = _planar_distance(position, previous_ball)
+
+        # Only measure progress outside the proximity radius.
+        previous_gap = max(0.0, previous_distance - 0.35)
+        current_gap = max(0.0, current_distance - 0.35)
+
+        robot_only_gap = max(
+            0.0, robot_only_distance - 0.35
+        )
+
+        # No pursuit measurement while remaining near the ball.
+        if previous_gap == 0.0 and current_gap == 0.0:
+            return 0.0
+
+        # Distance closed by the robot's own movement.
+        robot_progress = previous_gap - robot_only_gap
+
+        # Actual distance closed between robot and ball.
+        actual_progress = previous_gap - current_gap
+
+        # Retreating reduces accumulated pursuit progress.
+        if robot_progress < 0.0:
+            return robot_progress
+
+        # Reward only when the robot actively closes the gap.
+        if robot_progress > 0.0 and actual_progress > 0.0:
+            return min(robot_progress, actual_progress)
+
+        return 0.0
+
     def _trace_sample(self, step, ball, contacts, scorer) -> MatchStepSample:
         return MatchStepSample(
             step, step * self.model.opt.timestep,
@@ -682,7 +903,9 @@ class Simulation:
                 backward_ball_seconds=info["backward_ball_seconds"],
                 backward_excess_seconds=info["backward_excess_seconds"],
                 own_goal=info["own_goal"],
-                average_planar_speed=average_planar_speed
+                average_planar_speed=average_planar_speed,
+                productive_ball_contact_events=info["productive_ball_contact_events"],
+                ball_pursuit_progress=info["ball_pursuit_progress"]
             )
         return agents
 

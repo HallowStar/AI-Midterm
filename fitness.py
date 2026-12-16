@@ -79,8 +79,6 @@ def calculate_fitness_custom(report: MatchReport, role: str) -> float:
     # Actual elapsed simulation duration.
     elapsed_seconds = report.elapsed_seconds
 
-   
-
     # Invalid simulation states or robots leaving
     if (
         agent.invalid_state
@@ -99,40 +97,27 @@ def calculate_fitness_custom(report: MatchReport, role: str) -> float:
     else:
         proximity_ratio = 0.0
 
-    r1 = 0.75 * _clip_unit(proximity_ratio)
+    ball_proximity_reward = 0.5 * _clip_unit(proximity_ratio)
 
-    # ==========================================
-    # R2: BALL CONTACT REWARD
-    # Maximum reward: 0.40
-    # ==========================================
-
-    # Reward each ball contact event with 0.10 points.
-    # Only reward a maximum of four contact events.
-    r2 = 0.10 * min(agent.ball_contact_events, 4)
-
-    # ==========================================
-    # R3: GOAL SCORING REWARD
-    # Maximum reward: 5.00
-    # ==========================================
+    # Productive ball contact reward, award 0.10 per productive episode, capped at 0.30
+    productive_ball_contact_reward = 0.10 * \
+        min(agent.productive_ball_contact_events, 3)
 
     # Reward the robot if its team receives the goal.
     if report.scoring_player == role:
-        r3 = 5.0
+        goal_scoring_reward = 5.0
     else:
-        r3 = 0.0
+        goal_scoring_reward = 0.0
 
-    # ==========================================
-    # R4: CONTROLLED BALL PROGRESS REWARD
-    # Maximum reward: 1.25
-    # ==========================================
-
-    # Normalise controlled ball progress using the
-    # 2.56-metre distance between the two goal lines.
+    # Normalise controlled ball progress using the 2.56-metre distance between the two goal lines.
     progress_ratio = agent.controlled_ball_progress / 2.56
 
-    # Negative progress receives zero reward.
-    # Progress exceeding 2.56m receives the maximum reward.
-    r4 = 1.25 * _clip_unit(progress_ratio)
+    # Negative progress receives zero reward. Progress exceeding 2.56m receives the maximum reward.
+    controlled_ball_progress_reward = 1.50 * _clip_unit(progress_ratio)
+
+    # Ball Pursuit Reward
+    pursuit_ratio = agent.ball_pursuit_progress / 1.0
+    ball_pursuit_reward = 0.5 * _clip_unit(pursuit_ratio)
 
     # ==========================================
     # P1: GOAL CONCEDED PENALTY
@@ -208,7 +193,9 @@ def calculate_fitness_custom(report: MatchReport, role: str) -> float:
     # ==========================================
 
     # Combine all positive rewards.
-    total_rewards = r1 + r2 + r3 + r4
+    total_rewards = ball_proximity_reward + \
+        productive_ball_contact_reward + goal_scoring_reward + \
+        controlled_ball_progress_reward + ball_pursuit_reward
 
     # Combine all penalty deductions.
     total_penalties = p1 + p2 + p3 + p4 + p5

@@ -89,6 +89,10 @@ class AgentRunMetrics:
     own_goal: bool
     # Average horizontal movement speed
     average_planar_speed: float
+    # Number of productive ball contact
+    productive_ball_contact_events: int
+    # Total distance of ball pursuiting
+    ball_pursuit_progress: float
 
 
 @dataclass(frozen=True)

@@ -32,8 +32,19 @@ class SimulationTests(unittest.TestCase):
         address = int(self.simulation.ball_joint.qposadr[0])
         self.simulation.data.qpos[address:address + 3] = (1.34, 0.0, .05)
         mujoco.mj_forward(self.simulation.model, self.simulation.data)
-        self.assertEqual(self.simulation.scored_by(), "blue")
+
+        previous_ball = np.array([1.20, 0.0, 0.05])
+        ball = self.simulation.data.xpos[self.simulation.ball_id].copy()
+
+        goal_crossing_valid = {
+            "blue": False,
+            "red": False
+        }
+
+        self.assertEqual(self.simulation.scored_by(
+            previous_ball=previous_ball, ball=ball, goal_crossing_valid=goal_crossing_valid), "blue")
         random.seed(3)
+
         report = self.simulation.run_match(
             Creature(2).dna, Creature(2).dna, self.context, TrialLayout(.03))
         self.assertTrue(np.isfinite(report.maximum_ball_speed))
